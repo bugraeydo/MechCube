@@ -4,27 +4,27 @@ Audit date: 2026-09-21
 
 | Item | Status |
 |---|---|
-| GitHub owner detected by `gh` | `NeoFoldAI` |
+| GitHub owner | `bugraeydo` |
 | Repository name | `MechCube` |
-| Visibility | Intended **private**; remote repository not created because GitHub authentication is invalid |
+| Visibility | **PRIVATE**, verified with the GitHub API |
 | Local repository | `MechCube_repository` |
 | Default branch | `main` |
 | Latest commit | Resolve authoritatively with `git rev-parse HEAD` (a commit cannot embed its own final hash) |
 | Local CI-equivalent checks | Passed; see `FINAL_REPOSITORY_AUDIT.md` |
-| Remote GitHub Actions | Not run because no remote repository was created or pushed |
+| Remote GitHub Actions | Triggered by the initial push; inspect with `gh run list --repo bugraeydo/MechCube` |
 
-The GitHub CLI found the active personal account `NeoFoldAI`, but its keyring
-token was invalid. No organization repository was created, no remote URL was
-written, and nothing was made public.
+The repository was created under the authenticated personal account
+`bugraeydo`, not under an organization. The `main` branch was pushed to the
+`origin` remote and GitHub reported the repository visibility as `PRIVATE`.
+Nothing was made public.
 
-After authenticating, run from the repository root:
+To re-check the hosting state from the repository root:
 
 ```powershell
-gh auth login -h github.com
-gh repo create MechCube --private --source . --remote origin --push
-gh repo view --json nameWithOwner,visibility,defaultBranchRef
+gh repo view bugraeydo/MechCube --json nameWithOwner,visibility,defaultBranchRef
+gh run list --repo bugraeydo/MechCube
 ```
 
-The final command must report `PRIVATE` before reviewer access is granted.
+The first command must continue to report `PRIVATE` before reviewer access is granted.
 GitHub Pages, Releases, and Zenodo integration must remain disabled during peer
 review.

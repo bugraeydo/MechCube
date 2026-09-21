@@ -51,9 +51,8 @@ Audit date: 2026-09-21
 - [x] Local Git repository uses branch `main`.
 - [x] The repository is small enough for normal source-control use; exact size
   and file count are reported in the task handoff.
-- [ ] Private GitHub remote created and verified. Blocked only by invalid local
-  GitHub CLI authentication; the exact continuation commands are in
-  `PRIVATE_REPOSITORY_SETUP_REPORT.md`.
+- [x] Private GitHub remote `bugraeydo/MechCube` created, `main` pushed, and
+  visibility verified through the GitHub API.
 - [x] No public repository, GitHub Pages site, GitHub Release, Zenodo deposit, or
   DOI was created.
 
