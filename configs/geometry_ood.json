@@ -1,0 +1,6 @@
+{
+  "protocol": "leave one geometry-hole-state stratum out",
+  "strata": ["NoHoles_EC", "NoHoles_HC", "NoHoles_IC", "Holes_EC", "Holes_HC", "Holes_IC"],
+  "seed": 42,
+  "aggregation": "equal-weight mean of six fold-specific sample-weighted MAEs"
+}

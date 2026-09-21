@@ -1,0 +1,518 @@
+{
+  "experiment": "confirmatory grouped load-family five-fold CV",
+  "protocol": "configs/confirmatory_grouped_cv.json",
+  "outer_test_samples_are_disjoint_and_cover_dataset": true,
+  "by_fold": {
+    "0": {
+      "sample_count": 24513,
+      "family_count": 927,
+      "methods": {
+        "Raw-660": {
+          "mae": 5.24229959632469,
+          "rmse": 8.195859332476237,
+          "r2": 0.9825798444646856,
+          "bias": -0.42189778514488774,
+          "p95_absolute_error": 16.479875183105463,
+          "p99_absolute_error": 27.699997253417976,
+          "maximum_absolute_error": 142.33178329467773,
+          "p95_underprediction": 13.297184753417957,
+          "underprediction_rate": 0.5010402643495289
+        },
+        "Tucker-120": {
+          "mae": 5.4186245962607815,
+          "rmse": 8.310893747805643,
+          "r2": 0.9820874054191879,
+          "bias": -0.2826744572515977,
+          "p95_absolute_error": 16.657156372070293,
+          "p99_absolute_error": 28.248822326660186,
+          "maximum_absolute_error": 145.00732040405273,
+          "p95_underprediction": 13.55754089355466,
+          "underprediction_rate": 0.5065475461999756
+        },
+        "Tucker-240": {
+          "mae": 5.150851102419493,
+          "rmse": 8.099780742672303,
+          "r2": 0.9829858772294374,
+          "bias": -0.41743327884919684,
+          "p95_absolute_error": 16.30190963745116,
+          "p99_absolute_error": 27.871507568359426,
+          "maximum_absolute_error": 141.9518165588379,
+          "p95_underprediction": 13.247734069824213,
+          "underprediction_rate": 0.5040998653775548
+        },
+        "HDMR-240": {
+          "mae": 5.253449614923689,
+          "rmse": 8.298965887534422,
+          "r2": 0.9821387851165457,
+          "bias": -0.37629850727067504,
+          "p95_absolute_error": 16.61710815429687,
+          "p99_absolute_error": 29.140862426757835,
+          "maximum_absolute_error": 147.50518035888672,
+          "p95_underprediction": 13.465744018554679,
+          "underprediction_rate": 0.5060172153551177
+        },
+        "PCA-240": {
+          "mae": 8.016116321131488,
+          "rmse": 11.993602821850024,
+          "r2": 0.9626954022065317,
+          "bias": -0.37423112313830165,
+          "p95_absolute_error": 25.772045898437476,
+          "p99_absolute_error": 38.93364364624028,
+          "maximum_absolute_error": 138.19091033935547,
+          "p95_underprediction": 20.348536682128852,
+          "underprediction_rate": 0.5197650226410476
+        },
+        "EMPR-240": {
+          "mae": 5.895272802336712,
+          "rmse": 9.252465141924137,
+          "r2": 0.9777987231926706,
+          "bias": -0.21894692833639492,
+          "p95_absolute_error": 19.3639060974121,
+          "p99_absolute_error": 31.43660430908207,
+          "maximum_absolute_error": 148.80784225463867,
+          "p95_underprediction": 14.670860290527319,
+          "underprediction_rate": 0.5037735079345653
+        }
+      }
+    },
+    "1": {
+      "sample_count": 24494,
+      "family_count": 926,
+      "methods": {
+        "Raw-660": {
+          "mae": 5.047190567387625,
+          "rmse": 7.559015997336997,
+          "r2": 0.9854965729868315,
+          "bias": -0.45721737114885064,
+          "p95_absolute_error": 16.404812145233148,
+          "p99_absolute_error": 26.45323089599609,
+          "maximum_absolute_error": 55.530517578125,
+          "p95_underprediction": 13.294979858398431,
+          "underprediction_rate": 0.5193108516371356
+        },
+        "Tucker-120": {
+          "mae": 5.203618396866006,
+          "rmse": 7.693212049798709,
+          "r2": 0.9849770399902485,
+          "bias": -0.4980841389927346,
+          "p95_absolute_error": 16.823918151855455,
+          "p99_absolute_error": 26.555206146240234,
+          "maximum_absolute_error": 44.90473937988281,
+          "p95_underprediction": 13.448722839355463,
+          "underprediction_rate": 0.5287825589940394
+        },
+        "Tucker-240": {
+          "mae": 5.002044239028477,
+          "rmse": 7.502532256239324,
+          "r2": 0.9857125130261258,
+          "bias": -0.4413526245489284,
+          "p95_absolute_error": 16.47346801757812,
+          "p99_absolute_error": 26.346172370910644,
+          "maximum_absolute_error": 48.03761291503906,
+          "p95_underprediction": 13.273410797119135,
+          "underprediction_rate": 0.5088593124846901
+        },
+        "HDMR-240": {
+          "mae": 5.044577906475803,
+          "rmse": 7.6529048665235555,
+          "r2": 0.9851340477285192,
+          "bias": -0.40820618319309504,
+          "p95_absolute_error": 16.700830078124994,
+          "p99_absolute_error": 27.013572540283196,
+          "maximum_absolute_error": 59.34403991699219,
+          "p95_underprediction": 13.109207534790018,
+          "underprediction_rate": 0.5093084020576468
+        },
+        "PCA-240": {
+          "mae": 7.82747347089841,
+          "rmse": 11.38128383940128,
+          "r2": 0.9671206961519895,
+          "bias": -0.4036701546354636,
+          "p95_absolute_error": 24.972039413452148,
+          "p99_absolute_error": 36.90982292175293,
+          "maximum_absolute_error": 62.587371826171875,
+          "p95_underprediction": 20.054525375366197,
+          "underprediction_rate": 0.5182085408671512
+        },
+        "EMPR-240": {
+          "mae": 5.773026312337947,
+          "rmse": 8.515296525427027,
+          "r2": 0.9815948374844514,
+          "bias": -0.624951426964162,
+          "p95_absolute_error": 18.59776515960693,
+          "p99_absolute_error": 28.797268371582028,
+          "maximum_absolute_error": 50.18858337402344,
+          "p95_underprediction": 15.097670745849587,
+          "underprediction_rate": 0.5251898424103862
+        }
+      }
+    },
+    "2": {
+      "sample_count": 24437,
+      "family_count": 924,
+      "methods": {
+        "Raw-660": {
+          "mae": 5.2984327483145846,
+          "rmse": 7.904283928549235,
+          "r2": 0.9838622241005319,
+          "bias": -0.17180815833466492,
+          "p95_absolute_error": 16.80518035888672,
+          "p99_absolute_error": 27.814032592773433,
+          "maximum_absolute_error": 78.98809814453125,
+          "p95_underprediction": 13.40621948242188,
+          "underprediction_rate": 0.48557515243278637
+        },
+        "Tucker-120": {
+          "mae": 5.340161907573397,
+          "rmse": 7.962810081449482,
+          "r2": 0.983622359594188,
+          "bias": -0.0031955311514732026,
+          "p95_absolute_error": 16.78122711181641,
+          "p99_absolute_error": 27.72781921386716,
+          "maximum_absolute_error": 78.85308837890625,
+          "p95_underprediction": 13.565150451660166,
+          "underprediction_rate": 0.45684822195850555
+        },
+        "Tucker-240": {
+          "mae": 5.300492989816115,
+          "rmse": 7.887450909324731,
+          "r2": 0.9839308851565352,
+          "bias": -0.0898637859121498,
+          "p95_absolute_error": 16.759161376953127,
+          "p99_absolute_error": 27.347442626953118,
+          "maximum_absolute_error": 79.15684509277344,
+          "p95_underprediction": 13.278184509277347,
+          "underprediction_rate": 0.47403527437901544
+        },
+        "HDMR-240": {
+          "mae": 5.219256215548592,
+          "rmse": 7.831475595964986,
+          "r2": 0.9841581530219895,
+          "bias": -0.12076143188885383,
+          "p95_absolute_error": 16.709921264648447,
+          "p99_absolute_error": 28.049824218749958,
+          "maximum_absolute_error": 72.57810974121094,
+          "p95_underprediction": 13.421578979492189,
+          "underprediction_rate": 0.467528747391251
+        },
+        "PCA-240": {
+          "mae": 8.131260847088042,
+          "rmse": 12.022671351238237,
+          "r2": 0.9626646207607273,
+          "bias": -0.34379942822847287,
+          "p95_absolute_error": 25.704885864257815,
+          "p99_absolute_error": 40.88860931396484,
+          "maximum_absolute_error": 78.03520202636719,
+          "p95_underprediction": 20.620758056640636,
+          "underprediction_rate": 0.4844293489380857
+        },
+        "EMPR-240": {
+          "mae": 5.980028373475981,
+          "rmse": 8.918040002616417,
+          "r2": 0.9794573035773507,
+          "bias": -0.2814885676521487,
+          "p95_absolute_error": 19.529080200195313,
+          "p99_absolute_error": 30.81675689697264,
+          "maximum_absolute_error": 72.6253662109375,
+          "p95_underprediction": 15.437567901611338,
+          "underprediction_rate": 0.49285918893481195
+        }
+      }
+    },
+    "3": {
+      "sample_count": 24460,
+      "family_count": 925,
+      "methods": {
+        "Raw-660": {
+          "mae": 4.965141921966449,
+          "rmse": 7.344034468479526,
+          "r2": 0.9861006672271779,
+          "bias": -0.22916330274838714,
+          "p95_absolute_error": 15.986385345458984,
+          "p99_absolute_error": 24.558619995117184,
+          "maximum_absolute_error": 50.25873565673828,
+          "p95_underprediction": 12.967644119262694,
+          "underprediction_rate": 0.4928045789043336
+        },
+        "Tucker-120": {
+          "mae": 5.162096814662279,
+          "rmse": 7.680490962003321,
+          "r2": 0.9847979378183533,
+          "bias": -0.2979194555605228,
+          "p95_absolute_error": 16.47509307861328,
+          "p99_absolute_error": 25.975185623168944,
+          "maximum_absolute_error": 67.11766815185547,
+          "p95_underprediction": 13.669692993164062,
+          "underprediction_rate": 0.4962796402289452
+        },
+        "Tucker-240": {
+          "mae": 4.931744603386365,
+          "rmse": 7.343235517784785,
+          "r2": 0.9861036912537067,
+          "bias": -0.20013036688902808,
+          "p95_absolute_error": 15.991637039184566,
+          "p99_absolute_error": 24.81766159057617,
+          "maximum_absolute_error": 52.828636169433594,
+          "p95_underprediction": 13.041968536376947,
+          "underprediction_rate": 0.48356500408830744
+        },
+        "HDMR-240": {
+          "mae": 5.051741547635172,
+          "rmse": 7.481848808796417,
+          "r2": 0.9855741173364704,
+          "bias": -0.28882286715667155,
+          "p95_absolute_error": 16.420711517333977,
+          "p99_absolute_error": 24.86633087158203,
+          "maximum_absolute_error": 49.109174728393555,
+          "p95_underprediction": 13.493704223632811,
+          "underprediction_rate": 0.4866312346688471
+        },
+        "PCA-240": {
+          "mae": 7.956439614628167,
+          "rmse": 11.582997676263844,
+          "r2": 0.965424658511706,
+          "bias": 0.2925207929028151,
+          "p95_absolute_error": 25.08153915405273,
+          "p99_absolute_error": 37.38337356567383,
+          "maximum_absolute_error": 73.79464721679688,
+          "p95_underprediction": 19.46576404571533,
+          "underprediction_rate": 0.4742436631234669
+        },
+        "EMPR-240": {
+          "mae": 5.939230932073077,
+          "rmse": 8.644975725980599,
+          "r2": 0.9807401856706934,
+          "bias": -0.2845994418178162,
+          "p95_absolute_error": 18.29260559082031,
+          "p99_absolute_error": 28.40712211608886,
+          "maximum_absolute_error": 57.192108154296875,
+          "p95_underprediction": 14.789637756347656,
+          "underprediction_rate": 0.5107931316434996
+        }
+      }
+    },
+    "4": {
+      "sample_count": 24435,
+      "family_count": 924,
+      "methods": {
+        "Raw-660": {
+          "mae": 4.903158162584853,
+          "rmse": 7.367327540137157,
+          "r2": 0.9859256778158565,
+          "bias": 0.21528697024770913,
+          "p95_absolute_error": 15.687662887573243,
+          "p99_absolute_error": 26.087384948730463,
+          "maximum_absolute_error": 58.937063217163086,
+          "p95_underprediction": 11.949372863769531,
+          "underprediction_rate": 0.47464702271332104
+        },
+        "Tucker-120": {
+          "mae": 5.178344914677883,
+          "rmse": 7.743628141485254,
+          "r2": 0.9844512131281182,
+          "bias": 0.21072457656420573,
+          "p95_absolute_error": 16.758155822753906,
+          "p99_absolute_error": 27.017839355468748,
+          "maximum_absolute_error": 57.77395820617676,
+          "p95_underprediction": 12.669696807861314,
+          "underprediction_rate": 0.4677307141395539
+        },
+        "Tucker-240": {
+          "mae": 4.9902562085603135,
+          "rmse": 7.48588693165441,
+          "r2": 0.9854690483364245,
+          "bias": 0.22100391532659397,
+          "p95_absolute_error": 15.912427520751951,
+          "p99_absolute_error": 26.646268310546873,
+          "maximum_absolute_error": 59.12794303894043,
+          "p95_underprediction": 12.086200714111326,
+          "underprediction_rate": 0.4727644771843667
+        },
+        "HDMR-240": {
+          "mae": 5.069359890507629,
+          "rmse": 7.5521064087531595,
+          "r2": 0.985210832325859,
+          "bias": 0.22907647736056502,
+          "p95_absolute_error": 16.222735595703124,
+          "p99_absolute_error": 26.014210205078125,
+          "maximum_absolute_error": 63.42238807678223,
+          "p95_underprediction": 12.257147979736327,
+          "underprediction_rate": 0.4809903826478412
+        },
+        "PCA-240": {
+          "mae": 7.567469986790155,
+          "rmse": 10.942368216427836,
+          "r2": 0.9689522465044144,
+          "bias": -0.06714875566968834,
+          "p95_absolute_error": 23.488029479980458,
+          "p99_absolute_error": 36.21557250976562,
+          "maximum_absolute_error": 75.28916931152344,
+          "p95_underprediction": 17.858810806274413,
+          "underprediction_rate": 0.483036627788009
+        },
+        "EMPR-240": {
+          "mae": 5.501328035802829,
+          "rmse": 8.196210095339868,
+          "r2": 0.9825805797705403,
+          "bias": 0.33294464082801867,
+          "p95_absolute_error": 17.949678421020504,
+          "p99_absolute_error": 28.251883544921874,
+          "maximum_absolute_error": 60.51249122619629,
+          "p95_underprediction": 13.027676391601561,
+          "underprediction_rate": 0.4663392674442398
+        }
+      }
+    }
+  },
+  "pooled_out_of_fold": {
+    "Raw-660": {
+      "mae": 5.091297280073594,
+      "rmse": 7.681374433999755,
+      "r2": 0.9847984723882844,
+      "bias": -0.21321357807913718,
+      "p95_absolute_error": 16.274935913085926,
+      "p99_absolute_error": 26.511718444824183,
+      "maximum_absolute_error": 142.33178329467773,
+      "p95_underprediction": 12.993639373779285,
+      "underprediction_rate": 0.49469098161665537
+    },
+    "Tucker-120": {
+      "mae": 5.260623810503119,
+      "rmse": 7.881985747876482,
+      "r2": 0.9839940796299373,
+      "bias": -0.17447760665453393,
+      "p95_absolute_error": 16.691799926757803,
+      "p99_absolute_error": 27.07621582031249,
+      "maximum_absolute_error": 145.00732040405273,
+      "p95_underprediction": 13.39878463745117,
+      "underprediction_rate": 0.49126607214379714
+    },
+    "Tucker-240": {
+      "mae": 5.075065312872516,
+      "rmse": 7.669143065480411,
+      "r2": 0.984846845879646,
+      "bias": -0.18582784385655696,
+      "p95_absolute_error": 16.291115570068353,
+      "p99_absolute_error": 26.634898681640617,
+      "maximum_absolute_error": 141.9518165588379,
+      "p95_underprediction": 12.990842437744137,
+      "underprediction_rate": 0.48868308552464873
+    },
+    "HDMR-240": {
+      "mae": 5.127703127955222,
+      "rmse": 7.769203409076625,
+      "r2": 0.9844488559028817,
+      "bias": -0.19324155238535895,
+      "p95_absolute_error": 16.528698253631575,
+      "p99_absolute_error": 26.89152770996086,
+      "maximum_absolute_error": 147.50518035888672,
+      "p95_underprediction": 13.13219833374023,
+      "underprediction_rate": 0.4901135369751265
+    },
+    "PCA-240": {
+      "mae": 7.899806750074749,
+      "rmse": 11.591766191347057,
+      "r2": 0.9653814728425814,
+      "bias": -0.17940454121036956,
+      "p95_absolute_error": 25.039064025878908,
+      "p99_absolute_error": 38.18759918212887,
+      "maximum_absolute_error": 138.19091033935547,
+      "p95_underprediction": 19.726513671874997,
+      "underprediction_rate": 0.49595795290136424
+    },
+    "EMPR-240": {
+      "mae": 5.817832589886035,
+      "rmse": 8.713037191297076,
+      "r2": 0.9804409166657923,
+      "bias": -0.21562332929251454,
+      "p95_absolute_error": 18.736808395385737,
+      "p99_absolute_error": 29.51750968933101,
+      "maximum_absolute_error": 148.80784225463867,
+      "p95_underprediction": 14.643835449218738,
+      "underprediction_rate": 0.4998079108052216
+    }
+  },
+  "fold_macro": {
+    "Raw-660": {
+      "mae_mean": 5.09124459931564,
+      "mae_sample_sd": 0.17245556808410548
+    },
+    "Tucker-120": {
+      "mae_mean": 5.260569326008069,
+      "mae_sample_sd": 0.11293531902639893
+    },
+    "Tucker-240": {
+      "mae_mean": 5.0750778286421525,
+      "mae_sample_sd": 0.14968851810794645
+    },
+    "HDMR-240": {
+      "mae_mean": 5.127677035018176,
+      "mae_sample_sd": 0.10034694927496716
+    },
+    "PCA-240": {
+      "mae_mean": 7.899752048107253,
+      "mae_sample_sd": 0.2156304762994571
+    },
+    "EMPR-240": {
+      "mae_mean": 5.817777291205309,
+      "mae_sample_sd": 0.19314808837905267
+    }
+  },
+  "primary_comparisons": {
+    "Tucker-240_minus_Raw-660": {
+      "difference_definition": "Tucker-240 family-MAE minus Raw-660",
+      "observed_fold_family_macro_difference": -0.015340744377257165,
+      "difference_by_fold": [
+        -0.09094609353486077,
+        -0.048881142612587615,
+        0.00554202428730986,
+        -0.028923314390782422,
+        0.08650480436463512
+      ],
+      "hierarchical_95pct_CI": [
+        -0.07723907100432918,
+        0.05034315742140929
+      ],
+      "probability_difference_le_zero": 0.68065,
+      "two_sided_bootstrap_p": 0.6387,
+      "holm_adjusted_p": 1.0
+    },
+    "HDMR-240_minus_Raw-660": {
+      "difference_definition": "HDMR-240 family-MAE minus Raw-660",
+      "observed_fold_family_macro_difference": 0.024905239966926365,
+      "difference_by_fold": [
+        -0.0014875481485224268,
+        -0.027412209221937156,
+        -0.07838876154523122,
+        0.07353899939283771,
+        0.1582757193574849
+      ],
+      "hierarchical_95pct_CI": [
+        -0.06793783048424773,
+        0.12318933523934772
+      ],
+      "probability_difference_le_zero": 0.3051,
+      "two_sided_bootstrap_p": 0.6102,
+      "holm_adjusted_p": 1.0
+    },
+    "PCA-240_minus_Tucker-240": {
+      "difference_definition": "PCA-240 family-MAE minus Tucker-240",
+      "observed_fold_family_macro_difference": 2.690692195401146,
+      "difference_by_fold": [
+        2.731960339919808,
+        2.675343255359532,
+        2.727020669634373,
+        2.8417341619379344,
+        2.477402550154083
+      ],
+      "hierarchical_95pct_CI": [
+        2.5002394549606803,
+        2.8762968195537937
+      ],
+      "probability_difference_le_zero": 0.0,
+      "two_sided_bootstrap_p": 0.0,
+      "holm_adjusted_p": 0.0
+    }
+  },
+  "caveat": "This is a prospectively specified resampling confirmation on the existing dataset, not an external untouched dataset."
+}

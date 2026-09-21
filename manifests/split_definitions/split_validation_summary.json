@@ -1,0 +1,11 @@
+{
+  "manifest_rows": 122339,
+  "base_seed": 42,
+  "confirmatory_outer_folds": 5,
+  "confirmatory_seed": 20260730,
+  "family_level_assignment_file": "family_outer_fold_assignment.csv",
+  "geometry_strata": ["NoHoles_EC", "NoHoles_HC", "NoHoles_IC", "Holes_EC", "Holes_HC", "Holes_IC"],
+  "sample_level_archives_excluded": true,
+  "all_checks_passed": true,
+  "note": "Sanitized summary; excluded split archives are identified by SHA-256 in manifests/checksums/data_checksums.csv."
+}

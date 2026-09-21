@@ -1,0 +1,334 @@
+{
+  "principal_jobs": {
+    "attempted": 54,
+    "completed": 54,
+    "failed": 0
+  },
+  "element_types": [
+    "CPS8R"
+  ],
+  "contour1_verdict": "CONDITIONALLY SUPPORTED",
+  "mesh_convergence_acceptable": true,
+  "by_contour": {
+    "1": {
+      "reference_to_fine_percent": {
+        "median": 0.026985110188574926,
+        "mean": 0.030262817956263344,
+        "p90": 0.06532696711856986,
+        "maximum": 0.07814275015192466
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.03119093190476236,
+        "mean": 0.029123942982433895,
+        "p90": 0.04365774347746837,
+        "maximum": 0.05323714718755494
+      }
+    },
+    "2": {
+      "reference_to_fine_percent": {
+        "median": 0.01823643972281369,
+        "mean": 0.024884800749815826,
+        "p90": 0.047909556898628414,
+        "maximum": 0.08623570837878355
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.02164577517511937,
+        "mean": 0.021796449522123375,
+        "p90": 0.037466053279737566,
+        "maximum": 0.04946630396739292
+      }
+    },
+    "3": {
+      "reference_to_fine_percent": {
+        "median": 0.015322671582762903,
+        "mean": 0.020769405921383096,
+        "p90": 0.05239022694087858,
+        "maximum": 0.06004806977162944
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.020735420690728257,
+        "mean": 0.02033521648854196,
+        "p90": 0.0348480020611618,
+        "maximum": 0.04713212169918361
+      }
+    },
+    "4": {
+      "reference_to_fine_percent": {
+        "median": 0.01537077486678144,
+        "mean": 0.6830589901765126,
+        "p90": 0.04912311804992664,
+        "maximum": 11.967511613539376
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.015086320601313478,
+        "mean": 3.792149012814077,
+        "p90": 3.6204911941130424,
+        "maximum": 56.0502839727784
+      }
+    }
+  },
+  "contour1_by_family": {
+    "Holes_EC": {
+      "reference_to_fine_percent": {
+        "median": 0.021374820857283483,
+        "mean": 0.036113267820104294,
+        "p90": 0.06532359693166433,
+        "maximum": 0.07631079095025953
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.021382441114273603,
+        "mean": 0.030174178712159227,
+        "p90": 0.04686620597289868,
+        "maximum": 0.05323714718755494
+      }
+    },
+    "Holes_HC": {
+      "reference_to_fine_percent": {
+        "median": 0.02406551094722034,
+        "mean": 0.02652612095524014,
+        "p90": 0.03613382040753391,
+        "maximum": 0.039150897772612304
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.03077092965564988,
+        "mean": 0.026600939194867484,
+        "p90": 0.03991083349588188,
+        "maximum": 0.04219580945593988
+      }
+    },
+    "Holes_IC": {
+      "reference_to_fine_percent": {
+        "median": 0.00830069610442191,
+        "mean": 0.018406831883434893,
+        "p90": 0.03287308345682199,
+        "maximum": 0.03901618029492201
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.021702911240476033,
+        "mean": 0.021490663254148317,
+        "p90": 0.033465316128162614,
+        "maximum": 0.03640591735008426
+      }
+    },
+    "NoHoles_EC": {
+      "reference_to_fine_percent": {
+        "median": 0.06061961404784571,
+        "mean": 0.048209711671862505,
+        "p90": 0.07463812293110887,
+        "maximum": 0.07814275015192466
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.03925536011038476,
+        "mean": 0.03467671833552143,
+        "p90": 0.04175668515700851,
+        "maximum": 0.04238201641866445
+      }
+    },
+    "NoHoles_HC": {
+      "reference_to_fine_percent": {
+        "median": 0.029904709429929514,
+        "mean": 0.023988140517337258,
+        "p90": 0.03457005942330699,
+        "maximum": 0.035736396921651356
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.03161093415387484,
+        "mean": 0.0293723414835866,
+        "p90": 0.04362973878918364,
+        "maximum": 0.04663443994801084
+      }
+    },
+    "NoHoles_IC": {
+      "reference_to_fine_percent": {
+        "median": 0.031378756336173805,
+        "mean": 0.028332834889600988,
+        "p90": 0.036659880982696694,
+        "maximum": 0.037980162144327416
+      },
+      "coarse_to_fine_percent": {
+        "median": 0.039478010116342506,
+        "mean": 0.03242881691432032,
+        "p90": 0.04036505432168936,
+        "maximum": 0.040586815373026074
+      }
+    }
+  },
+  "reference_contour1_vs_later_absolute_percent": {
+    "median": 0.029121782277916446,
+    "mean": 0.2568142742746063,
+    "p90": 0.044987679799874405,
+    "maximum": 4.112854169496704
+  },
+  "fine_contour1_vs_later_absolute_percent": {
+    "median": 0.004053690145610587,
+    "mean": 0.006932765603681813,
+    "p90": 0.014439859524874962,
+    "maximum": 0.030663222653538668
+  },
+  "reference_contour1_signed_bias_percent": {
+    "median": -0.028236915774652177,
+    "mean": 0.20016952233613863,
+    "p90": -0.017701499769635524,
+    "maximum": 4.112854169496704
+  },
+  "fine_contour1_signed_bias_percent": {
+    "median": -0.004053690145610587,
+    "mean": -0.006932765603681813,
+    "p90": -0.002273593888091062,
+    "maximum": -0.0020876511589080263
+  },
+  "sign_issue_count": 0,
+  "singularity_count": 0,
+  "outer_contour_mesh_flags_over_5pct": [
+    {
+      "case_id": "C11",
+      "family": "Holes_HC",
+      "case_level": "central",
+      "contour": 4,
+      "coarse_value": 85.7568359375,
+      "reference_value": 85.76345825195312,
+      "fine_value": 97.4225082397461,
+      "reference_to_fine_relative_difference_percent": 11.967511613539376,
+      "coarse_to_fine_relative_difference_percent": 11.974309133509635
+    }
+  ],
+  "mesh_element_count_range": [
+    5708,
+    33057
+  ],
+  "mesh_node_count_range": [
+    17466,
+    100235
+  ],
+  "tip_dimension_range_mm": [
+    0.043899470104999866,
+    0.1725145814175398
+  ],
+  "worst_case": {
+    "meshes": {
+      "coarse": {
+        "k1": [
+          20.67057228088379,
+          20.670133590698242,
+          20.676166534423828,
+          20.672975540161133
+        ],
+        "elements": 6388,
+        "nodes": 19626,
+        "tip_dimension_mm": 0.14308899523331972
+      },
+      "reference": {
+        "k1": [
+          20.678361892700195,
+          20.682106018066406,
+          20.686771392822266,
+          20.673667907714844
+        ],
+        "elements": 13206,
+        "nodes": 40246,
+        "tip_dimension_mm": 0.12813260825749384
+      },
+      "fine": {
+        "k1": [
+          20.661701202392578,
+          20.66269302368164,
+          20.662399291992188,
+          20.665267944335938
+        ],
+        "elements": 31017,
+        "nodes": 93993,
+        "tip_dimension_mm": 0.11175715304959079
+      }
+    },
+    "contour1_reference_to_fine_percent": 0.08063561729219043,
+    "fine_four_contour_cv_percent": 0.006530986257691775
+  },
+  "internal_tip": {
+    "C14": {
+      "family": "NoHoles_IC",
+      "meshes": {
+        "reference": {
+          "left_k1": [
+            65.16506958007812,
+            65.17256927490234,
+            65.17750549316406,
+            65.18096923828125
+          ],
+          "right_k1": [
+            65.15445709228516,
+            65.1705322265625,
+            65.16827392578125,
+            65.17166137695312
+          ],
+          "left_cv_percent": 0.009163023618708488,
+          "right_cv_percent": 0.010597975683129533,
+          "left_right_contour1_magnitude_difference_percent": 0.016286872833185834,
+          "same_k1_sign": true
+        },
+        "fine": {
+          "left_k1": [
+            65.1855239868164,
+            65.18753051757812,
+            65.18785095214844,
+            65.18779754638672
+          ],
+          "right_k1": [
+            65.16799926757812,
+            65.18668365478516,
+            65.18608093261719,
+            65.18608856201172
+          ],
+          "left_cv_percent": 0.0014747403048838408,
+          "right_cv_percent": 0.012152890242658297,
+          "left_right_contour1_magnitude_difference_percent": 0.02688798706895013,
+          "same_k1_sign": true
+        }
+      },
+      "left_reference_to_fine_percent": 0.031378756336173805,
+      "right_reference_to_fine_percent": 0.02078040671060796
+    },
+    "C17": {
+      "family": "Holes_IC",
+      "meshes": {
+        "reference": {
+          "left_k1": [
+            72.05358123779297,
+            72.07205963134766,
+            72.07473754882812,
+            72.07493591308594
+          ],
+          "right_k1": [
+            72.05158996582031,
+            72.0528335571289,
+            72.04678344726562,
+            72.05851745605469
+          ],
+          "left_cv_percent": 0.01231606412034104,
+          "right_cv_percent": 0.0057979927047336595,
+          "left_right_contour1_magnitude_difference_percent": 0.0027636370798139976,
+          "same_k1_sign": true
+        },
+        "fine": {
+          "left_k1": [
+            72.05956268310547,
+            72.0624008178711,
+            72.0623550415039,
+            72.0643081665039
+          ],
+          "right_k1": [
+            72.0523681640625,
+            72.05416107177734,
+            72.05533599853516,
+            72.05746459960938
+          ],
+          "left_cv_percent": 0.002348506947616601,
+          "right_cv_percent": 0.0025689165802756124,
+          "left_right_contour1_magnitude_difference_percent": 0.009984626533938544,
+          "same_k1_sign": true
+        }
+      },
+      "left_reference_to_fine_percent": 0.00830069610442191,
+      "right_reference_to_fine_percent": 0.0010800453364913011
+    }
+  }
+}

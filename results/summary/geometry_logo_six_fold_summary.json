@@ -1,0 +1,566 @@
+{
+  "experiment": "six-fold leave-one-geometry-stratum-out",
+  "methods": [
+    "Raw-660",
+    "Tucker-120",
+    "Tucker-240",
+    "HDMR-240",
+    "PCA-240",
+    "EMPR-240"
+  ],
+  "folds": [
+    "noholes_ec",
+    "noholes_hc",
+    "noholes_ic",
+    "holes_ec",
+    "holes_hc",
+    "holes_ic"
+  ],
+  "by_fold": {
+    "noholes_ec": {
+      "sample_count": 19962,
+      "family_count": 667,
+      "methods": {
+        "Raw-660": {
+          "mae": 8.190021118722642,
+          "rmse": 12.454516906264592,
+          "r2": 0.9575812025421724,
+          "bias": -5.750574256671286,
+          "p95_absolute_error": 27.872093200683597,
+          "p99_absolute_error": 44.185795593261716,
+          "maximum_absolute_error": 65.46827697753906
+        },
+        "Tucker-120": {
+          "mae": 7.814445900900332,
+          "rmse": 11.652626822487308,
+          "r2": 0.9628676653312203,
+          "bias": -5.349114107615054,
+          "p95_absolute_error": 25.839377975463872,
+          "p99_absolute_error": 40.281412048339824,
+          "maximum_absolute_error": 62.548309326171875
+        },
+        "Tucker-240": {
+          "mae": 8.267250963244406,
+          "rmse": 12.521019633463649,
+          "r2": 0.9571269902724105,
+          "bias": -6.053779203432402,
+          "p95_absolute_error": 27.71391334533692,
+          "p99_absolute_error": 44.58635276794432,
+          "maximum_absolute_error": 68.29879760742188
+        },
+        "HDMR-240": {
+          "mae": 8.696403120899593,
+          "rmse": 13.070297343998025,
+          "r2": 0.9532829388259833,
+          "bias": -6.782628626338992,
+          "p95_absolute_error": 29.05218811035157,
+          "p99_absolute_error": 45.022210922241094,
+          "maximum_absolute_error": 72.63583374023438
+        },
+        "PCA-240": {
+          "mae": 9.24761449743662,
+          "rmse": 13.447731131322389,
+          "r2": 0.950545864524853,
+          "bias": -2.3697406045421427,
+          "p95_absolute_error": 28.942089462280283,
+          "p99_absolute_error": 45.16764114379882,
+          "maximum_absolute_error": 84.67892456054688
+        },
+        "EMPR-240": {
+          "mae": 8.610496769566751,
+          "rmse": 12.856622189226645,
+          "r2": 0.9547979279895314,
+          "bias": -5.624489548951373,
+          "p95_absolute_error": 28.24618530273438,
+          "p99_absolute_error": 44.83010063171386,
+          "maximum_absolute_error": 77.86946105957031
+        }
+      }
+    },
+    "noholes_hc": {
+      "sample_count": 15620,
+      "family_count": 781,
+      "methods": {
+        "Raw-660": {
+          "mae": 4.65812286711459,
+          "rmse": 6.779851303846207,
+          "r2": 0.9805384698589861,
+          "bias": 1.0567960098885458,
+          "p95_absolute_error": 14.074805450439452,
+          "p99_absolute_error": 21.821139907836905,
+          "maximum_absolute_error": 74.87429809570312
+        },
+        "Tucker-120": {
+          "mae": 4.53241867376873,
+          "rmse": 6.695357725720736,
+          "r2": 0.9810205240443552,
+          "bias": 0.5561383311293313,
+          "p95_absolute_error": 14.125034332275389,
+          "p99_absolute_error": 21.669541778564447,
+          "maximum_absolute_error": 78.49154663085938
+        },
+        "Tucker-240": {
+          "mae": 4.470075469689561,
+          "rmse": 6.616139189459564,
+          "r2": 0.9814669920626323,
+          "bias": 0.6678919922971858,
+          "p95_absolute_error": 13.887386703491211,
+          "p99_absolute_error": 21.63968708038329,
+          "maximum_absolute_error": 76.78144836425781
+        },
+        "HDMR-240": {
+          "mae": 4.6749963571560755,
+          "rmse": 6.747312996174129,
+          "r2": 0.9807248237098526,
+          "bias": 1.8628261051302901,
+          "p95_absolute_error": 14.169131946563711,
+          "p99_absolute_error": 20.91674926757812,
+          "maximum_absolute_error": 70.49070739746094
+        },
+        "PCA-240": {
+          "mae": 5.93320825511313,
+          "rmse": 8.66989392968603,
+          "r2": 0.968175307678935,
+          "bias": 1.4060906469095713,
+          "p95_absolute_error": 18.704983901977528,
+          "p99_absolute_error": 28.469566040039044,
+          "maximum_absolute_error": 79.00672912597656
+        },
+        "EMPR-240": {
+          "mae": 5.9620268217874655,
+          "rmse": 8.529034174158612,
+          "r2": 0.9692010185455068,
+          "bias": 2.635409409760661,
+          "p95_absolute_error": 17.759284448623653,
+          "p99_absolute_error": 26.075931930541973,
+          "maximum_absolute_error": 70.31552124023438
+        }
+      }
+    },
+    "noholes_ic": {
+      "sample_count": 25007,
+      "family_count": 836,
+      "methods": {
+        "Raw-660": {
+          "mae": 6.3734947433665035,
+          "rmse": 9.12939482290019,
+          "r2": 0.97040357551352,
+          "bias": -3.759914351805324,
+          "p95_absolute_error": 19.668846893310537,
+          "p99_absolute_error": 29.2623078918457,
+          "maximum_absolute_error": 61.767438888549805
+        },
+        "Tucker-120": {
+          "mae": 6.713278993010192,
+          "rmse": 9.55555043348719,
+          "r2": 0.9675759928601935,
+          "bias": -3.783218192192319,
+          "p95_absolute_error": 20.473059844970695,
+          "p99_absolute_error": 30.76882644653317,
+          "maximum_absolute_error": 60.835927963256836
+        },
+        "Tucker-240": {
+          "mae": 6.2909583620464575,
+          "rmse": 9.050509831919733,
+          "r2": 0.9709128374882898,
+          "bias": -3.69412447140023,
+          "p95_absolute_error": 19.491113281249984,
+          "p99_absolute_error": 29.16042633056639,
+          "maximum_absolute_error": 61.90054893493652
+        },
+        "HDMR-240": {
+          "mae": 6.447178866711707,
+          "rmse": 9.148943368884378,
+          "r2": 0.9702766916374455,
+          "bias": -2.9818750425905662,
+          "p95_absolute_error": 19.547177886962885,
+          "p99_absolute_error": 28.909320373535138,
+          "maximum_absolute_error": 66.10896110534668
+        },
+        "PCA-240": {
+          "mae": 9.78810016875547,
+          "rmse": 13.905191779896807,
+          "r2": 0.9313391407000821,
+          "bias": -3.794799286368779,
+          "p95_absolute_error": 29.50829238891594,
+          "p99_absolute_error": 44.421445198059054,
+          "maximum_absolute_error": 91.99549102783203
+        },
+        "EMPR-240": {
+          "mae": 8.206893488339157,
+          "rmse": 11.774587243309425,
+          "r2": 0.9507680937151507,
+          "bias": -5.616460559704132,
+          "p95_absolute_error": 25.906830978393554,
+          "p99_absolute_error": 36.60295022964474,
+          "maximum_absolute_error": 61.239389419555664
+        }
+      }
+    },
+    "holes_ec": {
+      "sample_count": 20095,
+      "family_count": 671,
+      "methods": {
+        "Raw-660": {
+          "mae": 7.191440707470357,
+          "rmse": 10.644151298976446,
+          "r2": 0.9772718385185712,
+          "bias": 3.3331362936680042,
+          "p95_absolute_error": 23.89407272338866,
+          "p99_absolute_error": 35.11382324218751,
+          "maximum_absolute_error": 59.7244873046875
+        },
+        "Tucker-120": {
+          "mae": 7.198605945271086,
+          "rmse": 10.603804147220467,
+          "r2": 0.9774438162662876,
+          "bias": 3.052491762674279,
+          "p95_absolute_error": 23.49881896972656,
+          "p99_absolute_error": 35.652981872558605,
+          "maximum_absolute_error": 51.50697326660156
+        },
+        "Tucker-240": {
+          "mae": 6.967840616630066,
+          "rmse": 10.355034008252568,
+          "r2": 0.9784897584551494,
+          "bias": 2.8453594580548534,
+          "p95_absolute_error": 23.290630340576147,
+          "p99_absolute_error": 34.467697753906265,
+          "maximum_absolute_error": 54.847259521484375
+        },
+        "HDMR-240": {
+          "mae": 7.020600564291774,
+          "rmse": 10.342278327123507,
+          "r2": 0.9785427199013447,
+          "bias": 2.485531184174404,
+          "p95_absolute_error": 23.257374572753903,
+          "p99_absolute_error": 34.48480285644538,
+          "maximum_absolute_error": 55.015960693359375
+        },
+        "PCA-240": {
+          "mae": 10.687396137380398,
+          "rmse": 14.903318385978402,
+          "r2": 0.9554437956324024,
+          "bias": 1.8444901509675318,
+          "p95_absolute_error": 32.16676864624022,
+          "p99_absolute_error": 44.60888763427744,
+          "maximum_absolute_error": 75.59199523925781
+        },
+        "EMPR-240": {
+          "mae": 8.947525876041194,
+          "rmse": 12.442566625353814,
+          "r2": 0.9689428086426238,
+          "bias": 0.025298125365979342,
+          "p95_absolute_error": 26.856101989746087,
+          "p99_absolute_error": 38.02178894042969,
+          "maximum_absolute_error": 60.022735595703125
+        }
+      }
+    },
+    "holes_hc": {
+      "sample_count": 16689,
+      "family_count": 835,
+      "methods": {
+        "Raw-660": {
+          "mae": 4.665342567593408,
+          "rmse": 7.167731853623489,
+          "r2": 0.9830465605810248,
+          "bias": 3.3606647833094376,
+          "p95_absolute_error": 13.538951873779295,
+          "p99_absolute_error": 19.96406768798828,
+          "maximum_absolute_error": 137.40325927734375
+        },
+        "Tucker-120": {
+          "mae": 4.800387260019237,
+          "rmse": 7.284011519450548,
+          "r2": 0.982492039150591,
+          "bias": 3.1108601263575997,
+          "p95_absolute_error": 13.708802494406697,
+          "p99_absolute_error": 19.690819091796868,
+          "maximum_absolute_error": 142.50334930419922
+        },
+        "Tucker-240": {
+          "mae": 4.742299476558106,
+          "rmse": 7.19632800004863,
+          "r2": 0.9829110169744696,
+          "bias": 3.4888387276795276,
+          "p95_absolute_error": 13.530759334564207,
+          "p99_absolute_error": 19.914756851196255,
+          "maximum_absolute_error": 137.28529357910156
+        },
+        "HDMR-240": {
+          "mae": 4.233199295094581,
+          "rmse": 6.746339736815253,
+          "r2": 0.9849813555936852,
+          "bias": 2.8081448360080237,
+          "p95_absolute_error": 12.289697265625,
+          "p99_absolute_error": 18.987508163452105,
+          "maximum_absolute_error": 145.01623153686523
+        },
+        "PCA-240": {
+          "mae": 5.8647120301787785,
+          "rmse": 9.114235247836286,
+          "r2": 0.9725883746868227,
+          "bias": -1.7409428347891436,
+          "p95_absolute_error": 18.857524490356433,
+          "p99_absolute_error": 29.03191253662109,
+          "maximum_absolute_error": 139.4964485168457
+        },
+        "EMPR-240": {
+          "mae": 5.978786933035486,
+          "rmse": 8.803738774831636,
+          "r2": 0.974424236095952,
+          "bias": 3.7076725171976257,
+          "p95_absolute_error": 17.51493196487426,
+          "p99_absolute_error": 25.512250518798773,
+          "maximum_absolute_error": 142.5275535583496
+        }
+      }
+    },
+    "holes_ic": {
+      "sample_count": 24966,
+      "family_count": 836,
+      "methods": {
+        "Raw-660": {
+          "mae": 5.656922511254747,
+          "rmse": 8.060233780389675,
+          "r2": 0.9837833586892967,
+          "bias": -1.790475872736057,
+          "p95_absolute_error": 17.563020706176758,
+          "p99_absolute_error": 24.87934188842771,
+          "maximum_absolute_error": 43.48363494873047
+        },
+        "Tucker-120": {
+          "mae": 5.45027100151381,
+          "rmse": 7.756173386721574,
+          "r2": 0.9849837789704645,
+          "bias": -1.8197206119496203,
+          "p95_absolute_error": 16.49842071533203,
+          "p99_absolute_error": 24.21000995635984,
+          "maximum_absolute_error": 59.046592712402344
+        },
+        "Tucker-240": {
+          "mae": 5.347058463969563,
+          "rmse": 7.752459126596081,
+          "r2": 0.984998157400064,
+          "bias": -1.4233316283073,
+          "p95_absolute_error": 17.02227210998535,
+          "p99_absolute_error": 24.387319660186755,
+          "maximum_absolute_error": 46.738380432128906
+        },
+        "HDMR-240": {
+          "mae": 6.1375953478171255,
+          "rmse": 8.7981138867577,
+          "r2": 0.9806783241045399,
+          "bias": -1.7429827929895927,
+          "p95_absolute_error": 19.264476776123047,
+          "p99_absolute_error": 28.10116500854487,
+          "maximum_absolute_error": 45.240928649902344
+        },
+        "PCA-240": {
+          "mae": 8.46182304515263,
+          "rmse": 11.956492789458286,
+          "r2": 0.9643160233338616,
+          "bias": -0.066366880682244,
+          "p95_absolute_error": 25.53849756717682,
+          "p99_absolute_error": 36.91829147338865,
+          "maximum_absolute_error": 70.56211853027344
+        },
+        "EMPR-240": {
+          "mae": 7.77787884900981,
+          "rmse": 10.93395245763386,
+          "r2": 0.9701585448611612,
+          "bias": -2.7142969808828252,
+          "p95_absolute_error": 23.587636947631836,
+          "p99_absolute_error": 33.93374061584472,
+          "maximum_absolute_error": 55.934532165527344
+        }
+      }
+    }
+  },
+  "pooled_out_of_fold": {
+    "Raw-660": {
+      "mae": 6.205982510457063,
+      "rmse": 9.332309477374999,
+      "r2": 0.9775618200710123,
+      "bias": -0.9313914620981658,
+      "p95_absolute_error": 19.904714965820308,
+      "p99_absolute_error": 32.50688278198229,
+      "maximum_absolute_error": 137.40325927734375
+    },
+    "Tucker-120": {
+      "mae": 6.175532183626833,
+      "rmse": 9.193856529198658,
+      "r2": 0.9782226612854857,
+      "bias": -1.0207149853631097,
+      "p95_absolute_error": 19.47718200683594,
+      "p99_absolute_error": 31.6654718017578,
+      "maximum_absolute_error": 142.50334930419922
+    },
+    "Tucker-240": {
+      "mae": 6.0882391804040825,
+      "rmse": 9.211703820435252,
+      "r2": 0.9781380300431749,
+      "bias": -1.0047834933423134,
+      "p95_absolute_error": 19.664090728759756,
+      "p99_absolute_error": 32.08733276367186,
+      "maximum_absolute_error": 137.28529357910156
+    },
+    "HDMR-240": {
+      "mae": 6.316903693400422,
+      "rmse": 9.506396901644603,
+      "r2": 0.9767168762421914,
+      "bias": -1.0427473509065934,
+      "p95_absolute_error": 20.449845123291,
+      "p99_absolute_error": 32.759382934570255,
+      "maximum_absolute_error": 145.01623153686523
+    },
+    "PCA-240": {
+      "mae": 8.549570399139753,
+      "rmse": 12.474639653438675,
+      "r2": 0.9599072930096983,
+      "bias": -0.9308940953137036,
+      "p95_absolute_error": 26.851521301269525,
+      "p99_absolute_error": 40.76300292968746,
+      "maximum_absolute_error": 139.4964485168457
+    },
+    "EMPR-240": {
+      "mae": 7.716283539036325,
+      "rmse": 11.180240911166303,
+      "r2": 0.9677958615508869,
+      "bias": -1.7732793350297704,
+      "p95_absolute_error": 24.115639495849607,
+      "p99_absolute_error": 36.198051757812465,
+      "maximum_absolute_error": 142.5275535583496
+    }
+  },
+  "fold_macro": {
+    "Raw-660": {
+      "mae_mean": 6.122557419253709,
+      "mae_sample_sd": 1.4117185783313153
+    },
+    "Tucker-120": {
+      "mae_mean": 6.084901295747232,
+      "mae_sample_sd": 1.3482919066648
+    },
+    "Tucker-240": {
+      "mae_mean": 6.0142472253563595,
+      "mae_sample_sd": 1.4497857484455832
+    },
+    "HDMR-240": {
+      "mae_mean": 6.201662258661809,
+      "mae_sample_sd": 1.6226108655988163
+    },
+    "PCA-240": {
+      "mae_mean": 8.330475689002839,
+      "mae_sample_sd": 2.018168497257989
+    },
+    "EMPR-240": {
+      "mae_mean": 7.580601456296644,
+      "mae_sample_sd": 1.3073576724884621
+    }
+  },
+  "paired_hierarchical_bootstrap": {
+    "Tucker-120_minus_Raw-660": {
+      "fold_family_macro_difference": -0.038412376260234186,
+      "difference_by_fold": {
+        "noholes_ec": -0.375770971323008,
+        "noholes_hc": -0.12570419334585892,
+        "noholes_ic": 0.3357919669109902,
+        "holes_ec": 0.007338028511828762,
+        "holes_hc": 0.13509562018550259,
+        "holes_ic": -0.20722470850085983
+      },
+      "hierarchical_95pct_CI": [
+        -0.23554707268191039,
+        0.16392657506812439
+      ],
+      "probability_difference_le_zero": 0.64385,
+      "resampling_units": [
+        "geometry_stratum_fold",
+        "load_family"
+      ]
+    },
+    "Tucker-240_minus_Raw-660": {
+      "fold_family_macro_difference": -0.10857333698318404,
+      "difference_by_fold": {
+        "noholes_ec": 0.07778653328178488,
+        "noholes_hc": -0.18804739742502857,
+        "noholes_ic": -0.08312071940241927,
+        "holes_ec": -0.22322027411296616,
+        "holes_hc": 0.07686769121404496,
+        "holes_ic": -0.31170585545452006
+      },
+      "hierarchical_95pct_CI": [
+        -0.23124845173687533,
+        0.01458162618474334
+      ],
+      "probability_difference_le_zero": 0.9572,
+      "resampling_units": [
+        "geometry_stratum_fold",
+        "load_family"
+      ]
+    },
+    "HDMR-240_minus_Raw-660": {
+      "fold_family_macro_difference": 0.07808228290225613,
+      "difference_by_fold": {
+        "noholes_ec": 0.5075239189623375,
+        "noholes_hc": 0.016873490041486718,
+        "noholes_ic": 0.06871183801161616,
+        "holes_ec": -0.169183181211372,
+        "holes_hc": -0.4324673761492906,
+        "holes_ic": 0.47703500775875896
+      },
+      "hierarchical_95pct_CI": [
+        -0.19528988607603748,
+        0.35461071195468097
+      ],
+      "probability_difference_le_zero": 0.2965,
+      "resampling_units": [
+        "geometry_stratum_fold",
+        "load_family"
+      ]
+    },
+    "PCA-240_minus_Raw-660": {
+      "fold_family_macro_difference": 2.206489532242991,
+      "difference_by_fold": {
+        "noholes_ec": 1.0545599653529847,
+        "noholes_hc": 1.2750853879985409,
+        "noholes_ic": 3.411299496667348,
+        "holes_ec": 3.4940434210158773,
+        "holes_hc": 1.1996551554013875,
+        "holes_ic": 2.804293767021808
+      },
+      "hierarchical_95pct_CI": [
+        1.3659420143583814,
+        3.0651502596749833
+      ],
+      "probability_difference_le_zero": 0.0,
+      "resampling_units": [
+        "geometry_stratum_fold",
+        "load_family"
+      ]
+    },
+    "EMPR-240_minus_Raw-660": {
+      "fold_family_macro_difference": 1.4573651848754536,
+      "difference_by_fold": {
+        "noholes_ec": 0.42012181764497086,
+        "noholes_hc": 1.3039039546728766,
+        "noholes_ic": 1.8285809209671735,
+        "holes_ec": 1.7579775656421546,
+        "holes_hc": 1.3138744821719315,
+        "holes_ic": 2.119732368153615
+      },
+      "hierarchical_95pct_CI": [
+        0.9631890746504381,
+        1.8779487392113352
+      ],
+      "probability_difference_le_zero": 0.0,
+      "resampling_units": [
+        "geometry_stratum_fold",
+        "load_family"
+      ]
+    }
+  },
+  "interpretation_constraint": "Each geometry stratum is a distinct domain; primary aggregate is the equally weighted fold macro, with pooled metrics secondary."
+}

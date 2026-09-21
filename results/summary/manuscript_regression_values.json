@@ -1,0 +1,48 @@
+{
+  "table_2_grouped": {
+    "Raw-660": {"sample_weighted_mae": 5.091, "family_macro_mae": 4.958, "rmse": 7.681, "r2": 0.98480},
+    "Tucker-120": {"sample_weighted_mae": 5.261, "family_macro_mae": 5.141, "rmse": 7.882, "r2": 0.98399},
+    "Tucker-240": {"sample_weighted_mae": 5.075, "family_macro_mae": 4.943, "rmse": 7.669, "r2": 0.98485},
+    "HDMR-240": {"sample_weighted_mae": 5.128, "family_macro_mae": 4.983, "rmse": 7.769, "r2": 0.98445},
+    "EMPR-240": {"sample_weighted_mae": 5.818, "family_macro_mae": 5.686, "rmse": 8.713, "r2": 0.98044},
+    "PCA-240": {"sample_weighted_mae": 7.900, "family_macro_mae": 7.633, "rmse": 11.592, "r2": 0.96538}
+  },
+  "paired_tucker240_minus_raw660": {"difference": -0.015, "ci95": [-0.077, 0.050]},
+  "table_3_fe_validation": {
+    "principal_attempted": 54,
+    "principal_completed": 54,
+    "principal_failed": 0,
+    "contour1_reference_to_fine_median_percent": 0.027,
+    "contour1_reference_to_fine_p90_percent": 0.065,
+    "contour1_reference_to_fine_maximum_percent": 0.078,
+    "fine_contour1_vs_mean_2_4_median_percent": 0.004,
+    "fine_contour1_vs_mean_2_4_maximum_percent": 0.031,
+    "localized_contour4_change_percent": 11.968
+  },
+  "table_4_low_data_mae": {
+    "Raw-660": [7.102, 6.784, 5.698, 5.450, 5.266],
+    "Tucker-120": [5.820, 5.731, 5.586, 5.511, 5.457],
+    "Tucker-240": [8.268, 5.718, 5.459, 5.327, 5.224],
+    "HDMR-240": [5.960, 5.662, 5.533, 5.447, 5.379]
+  },
+  "table_5_ood_mae": {
+    "Raw-660": {"held_out_angle": 7.739, "six_fold_mean": 6.123},
+    "Tucker-240": {"held_out_angle": 7.786, "six_fold_mean": 6.014},
+    "HDMR-240": {"held_out_angle": 6.671, "six_fold_mean": 6.202},
+    "EMPR-240": {"held_out_angle": 8.941, "six_fold_mean": 7.581},
+    "PCA-240": {"held_out_angle": 14.175, "six_fold_mean": 8.330},
+    "Parameter-only": {"held_out_angle": 5.301, "six_fold_mean": 7.537}
+  },
+  "table_6_tail": {
+    "Raw-660": {"bias": -0.213, "p95": 16.275, "p99": 26.512, "maximum": 142.332},
+    "Tucker-240": {"bias": -0.186, "p95": 16.291, "p99": 26.635, "maximum": 141.952},
+    "HDMR-240": {"bias": -0.193, "p95": 16.529, "p99": 26.892, "maximum": 147.505}
+  },
+  "table_7_cost": {
+    "Raw-660": {"inputs": 660, "bytes": 2640, "shared_values": 12, "seconds": 8.111},
+    "Tucker-240": {"inputs": 240, "bytes": 960, "shared_values": 218, "seconds": 5.019},
+    "HDMR-240": {"inputs": 240, "bytes": 960, "shared_values": 19120, "seconds": 5.417},
+    "PCA-240": {"inputs": 240, "bytes": 960, "shared_values": 159072, "seconds": 4.854}
+  },
+  "figure_8_tensorization_mae": {"11x10": 5.224, "10x11": 5.232, "5x22": 7.458, "2x55": 7.461, "random_11x10": 6.120}
+}

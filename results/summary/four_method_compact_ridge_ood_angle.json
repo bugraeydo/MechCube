@@ -1,0 +1,947 @@
+{
+  "experiment": "four-method exact coefficient-budget Ridge comparison",
+  "split": "ood_angle_extrapolation.npz",
+  "budgets": [
+    120,
+    240
+  ],
+  "target": "K1/load, converted to K1 for primary metrics",
+  "common_predictor": "Ridge with validation-selected alpha",
+  "g123_included": false,
+  "component_method_definition": "28 exact g0-g1-g2-g3 coefficients plus shared-PCA coefficients from g12/g13/g23",
+  "outcomes": {
+    "Shared Tucker": {
+      "120": {
+        "selected_alpha": 0.0001,
+        "validation_candidates": [
+          {
+            "alpha": 0.0001,
+            "val_mae_ratio": 0.6742672350815945
+          },
+          {
+            "alpha": 0.001,
+            "val_mae_ratio": 0.6742675032561315
+          },
+          {
+            "alpha": 0.01,
+            "val_mae_ratio": 0.6742701849812491
+          },
+          {
+            "alpha": 0.1,
+            "val_mae_ratio": 0.6742970002099048
+          },
+          {
+            "alpha": 1.0,
+            "val_mae_ratio": 0.6745650424413636
+          },
+          {
+            "alpha": 10.0,
+            "val_mae_ratio": 0.6772313098166057
+          },
+          {
+            "alpha": 100.0,
+            "val_mae_ratio": 0.7021939907758125
+          },
+          {
+            "alpha": 1000.0,
+            "val_mae_ratio": 0.8641606052131405
+          }
+        ],
+        "test_K1_metrics": {
+          "mae": 8.75298741091848,
+          "rmse": 12.045023109339404,
+          "r2": 0.8750345293235682,
+          "bias": 8.415923865636755
+        },
+        "test_K1_over_load_metrics": {
+          "mae": 0.6093680871440977,
+          "rmse": 0.7345657170667567,
+          "r2": 0.8107670417112917,
+          "bias": 0.5793840267524214
+        },
+        "ranks": [
+          4,
+          10,
+          3
+        ],
+        "coefficient_count": 120
+      },
+      "240": {
+        "selected_alpha": 0.0001,
+        "validation_candidates": [
+          {
+            "alpha": 0.0001,
+            "val_mae_ratio": 0.629414005637625
+          },
+          {
+            "alpha": 0.001,
+            "val_mae_ratio": 0.6294143385735181
+          },
+          {
+            "alpha": 0.01,
+            "val_mae_ratio": 0.6294176679015779
+          },
+          {
+            "alpha": 0.1,
+            "val_mae_ratio": 0.6294509581002743
+          },
+          {
+            "alpha": 1.0,
+            "val_mae_ratio": 0.629783552254099
+          },
+          {
+            "alpha": 10.0,
+            "val_mae_ratio": 0.6330790685410757
+          },
+          {
+            "alpha": 100.0,
+            "val_mae_ratio": 0.6637213924443565
+          },
+          {
+            "alpha": 1000.0,
+            "val_mae_ratio": 0.8502413560741297
+          }
+        ],
+        "test_K1_metrics": {
+          "mae": 7.786384024801402,
+          "rmse": 10.98687679145109,
+          "r2": 0.8960263565655255,
+          "bias": 7.439833525859229
+        },
+        "test_K1_over_load_metrics": {
+          "mae": 0.5458605601063812,
+          "rmse": 0.6759994468118632,
+          "r2": 0.8397388891106128,
+          "bias": 0.5157421099493426
+        },
+        "ranks": [
+          8,
+          10,
+          3
+        ],
+        "coefficient_count": 240
+      }
+    },
+    "Flat PCA": {
+      "120": {
+        "selected_alpha": 0.0001,
+        "validation_candidates": [
+          {
+            "alpha": 0.0001,
+            "val_mae_ratio": 1.1301516750253418
+          },
+          {
+            "alpha": 0.001,
+            "val_mae_ratio": 1.1301516992360887
+          },
+          {
+            "alpha": 0.01,
+            "val_mae_ratio": 1.1301519413435293
+          },
+          {
+            "alpha": 0.1,
+            "val_mae_ratio": 1.1301543624151225
+          },
+          {
+            "alpha": 1.0,
+            "val_mae_ratio": 1.1301785728486753
+          },
+          {
+            "alpha": 10.0,
+            "val_mae_ratio": 1.1304206489506299
+          },
+          {
+            "alpha": 100.0,
+            "val_mae_ratio": 1.132838589931569
+          },
+          {
+            "alpha": 1000.0,
+            "val_mae_ratio": 1.1568328274604458
+          }
+        ],
+        "test_K1_metrics": {
+          "mae": 17.644629181714585,
+          "rmse": 23.34934009069424,
+          "r2": 0.5304044466716133,
+          "bias": 17.15960195102778
+        },
+        "test_K1_over_load_metrics": {
+          "mae": 1.1892123486900306,
+          "rmse": 1.3530039215538527,
+          "r2": 0.3580021428914859,
+          "bias": 1.1431484537137175
+        },
+        "coefficient_count": 120,
+        "retained_variance_fraction": 0.7164081563316225
+      },
+      "240": {
+        "selected_alpha": 0.0001,
+        "validation_candidates": [
+          {
+            "alpha": 0.0001,
+            "val_mae_ratio": 0.969605627370195
+          },
+          {
+            "alpha": 0.001,
+            "val_mae_ratio": 0.9696056523798254
+          },
+          {
+            "alpha": 0.01,
+            "val_mae_ratio": 0.9696059024761028
+          },
+          {
+            "alpha": 0.1,
+            "val_mae_ratio": 0.9696084034359689
+          },
+          {
+            "alpha": 1.0,
+            "val_mae_ratio": 0.9696334127429327
+          },
+          {
+            "alpha": 10.0,
+            "val_mae_ratio": 0.9698834766473772
+          },
+          {
+            "alpha": 100.0,
+            "val_mae_ratio": 0.972381202600198
+          },
+          {
+            "alpha": 1000.0,
+            "val_mae_ratio": 0.9972773796104888
+          }
+        ],
+        "test_K1_metrics": {
+          "mae": 14.175393352334428,
+          "rmse": 18.846411456837238,
+          "r2": 0.6940629384729552,
+          "bias": 13.623435466373595
+        },
+        "test_K1_over_load_metrics": {
+          "mae": 0.9585899816401765,
+          "rmse": 1.0983687850507833,
+          "r2": 0.5769109048663675,
+          "bias": 0.9075359404590546
+        },
+        "coefficient_count": 240,
+        "retained_variance_fraction": 0.9272977977169736
+      }
+    },
+    "HDMR": {
+      "120": {
+        "selected_alpha": 1.0,
+        "validation_candidates": [
+          {
+            "alpha": 0.0001,
+            "val_mae_ratio": 0.8484647419913347
+          },
+          {
+            "alpha": 0.001,
+            "val_mae_ratio": 0.8484642937729157
+          },
+          {
+            "alpha": 0.01,
+            "val_mae_ratio": 0.8484598571341518
+          },
+          {
+            "alpha": 0.1,
+            "val_mae_ratio": 0.8484227283811627
+          },
+          {
+            "alpha": 1.0,
+            "val_mae_ratio": 0.8483507499476662
+          },
+          {
+            "alpha": 10.0,
+            "val_mae_ratio": 0.8487008434071405
+          },
+          {
+            "alpha": 100.0,
+            "val_mae_ratio": 0.8513625619313842
+          },
+          {
+            "alpha": 1000.0,
+            "val_mae_ratio": 0.8730396513716041
+          }
+        ],
+        "test_K1_metrics": {
+          "mae": 11.875133482955098,
+          "rmse": 16.521006875389663,
+          "r2": 0.7649026260690879,
+          "bias": 11.241833509220411
+        },
+        "test_K1_over_load_metrics": {
+          "mae": 0.8062537590409469,
+          "rmse": 0.9710899261925656,
+          "r2": 0.6692846404198922,
+          "bias": 0.7484631255579328
+        },
+        "coefficient_count": 120,
+        "main_coefficient_count": 28,
+        "pair_coefficient_allocation": {
+          "g12": 58,
+          "g13": 16,
+          "g23": 18
+        }
+      },
+      "240": {
+        "selected_alpha": 0.0001,
+        "validation_candidates": [
+          {
+            "alpha": 0.0001,
+            "val_mae_ratio": 0.584503208808956
+          },
+          {
+            "alpha": 0.001,
+            "val_mae_ratio": 0.5845032616406067
+          },
+          {
+            "alpha": 0.01,
+            "val_mae_ratio": 0.5845041612269916
+          },
+          {
+            "alpha": 0.1,
+            "val_mae_ratio": 0.5845174943572492
+          },
+          {
+            "alpha": 1.0,
+            "val_mae_ratio": 0.5846071657469735
+          },
+          {
+            "alpha": 10.0,
+            "val_mae_ratio": 0.5851078218297702
+          },
+          {
+            "alpha": 100.0,
+            "val_mae_ratio": 0.589356014842919
+          },
+          {
+            "alpha": 1000.0,
+            "val_mae_ratio": 0.6291884095339157
+          }
+        ],
+        "test_K1_metrics": {
+          "mae": 6.6709384957706925,
+          "rmse": 9.930822233875505,
+          "r2": 0.9150535625232064,
+          "bias": 6.02490584956833
+        },
+        "test_K1_over_load_metrics": {
+          "mae": 0.4687431028658642,
+          "rmse": 0.6178329165644537,
+          "r2": 0.8661317601643231,
+          "bias": 0.4156895546116479
+        },
+        "coefficient_count": 240,
+        "main_coefficient_count": 28,
+        "pair_coefficient_allocation": {
+          "g12": 110,
+          "g13": 60,
+          "g23": 42
+        }
+      }
+    },
+    "EMPR": {
+      "120": {
+        "selected_alpha": 0.0001,
+        "validation_candidates": [
+          {
+            "alpha": 0.0001,
+            "val_mae_ratio": 1.147564621215003
+          },
+          {
+            "alpha": 0.001,
+            "val_mae_ratio": 1.1475661880301258
+          },
+          {
+            "alpha": 0.01,
+            "val_mae_ratio": 1.1475818334132644
+          },
+          {
+            "alpha": 0.1,
+            "val_mae_ratio": 1.1477381472471226
+          },
+          {
+            "alpha": 1.0,
+            "val_mae_ratio": 1.149294482128263
+          },
+          {
+            "alpha": 10.0,
+            "val_mae_ratio": 1.1636568082257805
+          },
+          {
+            "alpha": 100.0,
+            "val_mae_ratio": 1.2428906263982227
+          },
+          {
+            "alpha": 1000.0,
+            "val_mae_ratio": 1.3471673319450992
+          }
+        ],
+        "test_K1_metrics": {
+          "mae": 17.18247095821371,
+          "rmse": 21.856359257110366,
+          "r2": 0.5885373721464198,
+          "bias": 16.896167481313622
+        },
+        "test_K1_over_load_metrics": {
+          "mae": 1.205073814620612,
+          "rmse": 1.322065377641677,
+          "r2": 0.38702701903376735,
+          "bias": 1.181055380161877
+        },
+        "coefficient_count": 120,
+        "main_coefficient_count": 28,
+        "pair_coefficient_allocation": {
+          "g12": 49,
+          "g13": 21,
+          "g23": 22
+        }
+      },
+      "240": {
+        "selected_alpha": 0.0001,
+        "validation_candidates": [
+          {
+            "alpha": 0.0001,
+            "val_mae_ratio": 0.7268616782771987
+          },
+          {
+            "alpha": 0.001,
+            "val_mae_ratio": 0.7268621928690295
+          },
+          {
+            "alpha": 0.01,
+            "val_mae_ratio": 0.7268673544579551
+          },
+          {
+            "alpha": 0.1,
+            "val_mae_ratio": 0.7269188797372066
+          },
+          {
+            "alpha": 1.0,
+            "val_mae_ratio": 0.7274252874971966
+          },
+          {
+            "alpha": 10.0,
+            "val_mae_ratio": 0.7318664474892358
+          },
+          {
+            "alpha": 100.0,
+            "val_mae_ratio": 0.7601226747322046
+          },
+          {
+            "alpha": 1000.0,
+            "val_mae_ratio": 0.8634770865810579
+          }
+        ],
+        "test_K1_metrics": {
+          "mae": 8.941181631986993,
+          "rmse": 12.352306659558689,
+          "r2": 0.8685771490537937,
+          "bias": 8.354683098707614
+        },
+        "test_K1_over_load_metrics": {
+          "mae": 0.6752038684145188,
+          "rmse": 0.8451951979281648,
+          "r2": 0.7494759006275952,
+          "bias": 0.6316746603085691
+        },
+        "coefficient_count": 240,
+        "main_coefficient_count": 28,
+        "pair_coefficient_allocation": {
+          "g12": 110,
+          "g13": 54,
+          "g23": 48
+        }
+      }
+    }
+  },
+  "component_basis_reports": {
+    "HDMR": {
+      "pair_dimensions": {
+        "g12": 110,
+        "g13": 66,
+        "g23": 60
+      },
+      "position_standardization": "train-only mean/std for every component entry",
+      "allocation_rule": "retain all 28 main coefficients, then select pair principal components by descending train eigenvalue across branches"
+    },
+    "EMPR": {
+      "pair_dimensions": {
+        "g12": 110,
+        "g13": 66,
+        "g23": 60
+      },
+      "position_standardization": "train-only mean/std for every component entry",
+      "allocation_rule": "retain all 28 main coefficients, then select pair principal components by descending train eigenvalue across branches"
+    }
+  },
+  "paired_family_bootstrap": {
+    "120": {
+      "Shared Tucker_minus_Flat PCA": {
+        "a_minus_b_family_macro_mae": -7.943078661549489,
+        "ci95_low": -8.517045696744116,
+        "ci95_high": -7.366251690180526,
+        "probability_a_better_than_b": 1.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "Shared Tucker_minus_HDMR": {
+        "a_minus_b_family_macro_mae": -2.6944688855156107,
+        "ci95_low": -3.0153771735013346,
+        "ci95_high": -2.375289685747193,
+        "probability_a_better_than_b": 1.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "Shared Tucker_minus_EMPR": {
+        "a_minus_b_family_macro_mae": -8.188402929110293,
+        "ci95_low": -8.719344715163919,
+        "ci95_high": -7.6658854475461595,
+        "probability_a_better_than_b": 1.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "Flat PCA_minus_HDMR": {
+        "a_minus_b_family_macro_mae": 5.248609776033877,
+        "ci95_low": 4.756959700685927,
+        "ci95_high": 5.751506737815242,
+        "probability_a_better_than_b": 0.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "Flat PCA_minus_EMPR": {
+        "a_minus_b_family_macro_mae": -0.24532426756080525,
+        "ci95_low": -0.7228841487271872,
+        "ci95_high": 0.22472911080320737,
+        "probability_a_better_than_b": 0.8509,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "HDMR_minus_EMPR": {
+        "a_minus_b_family_macro_mae": -5.493934043594683,
+        "ci95_low": -6.0590475615090424,
+        "ci95_high": -4.939973113748471,
+        "probability_a_better_than_b": 1.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      }
+    },
+    "240": {
+      "Shared Tucker_minus_Flat PCA": {
+        "a_minus_b_family_macro_mae": -5.651602507771349,
+        "ci95_low": -6.079199006903441,
+        "ci95_high": -5.2096338387345025,
+        "probability_a_better_than_b": 1.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "Shared Tucker_minus_HDMR": {
+        "a_minus_b_family_macro_mae": 1.058483550893131,
+        "ci95_low": 0.9199535329011043,
+        "ci95_high": 1.1919271432079657,
+        "probability_a_better_than_b": 0.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "Shared Tucker_minus_EMPR": {
+        "a_minus_b_family_macro_mae": -1.804064640536676,
+        "ci95_low": -2.183395815514839,
+        "ci95_high": -1.432571924981052,
+        "probability_a_better_than_b": 1.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "Flat PCA_minus_HDMR": {
+        "a_minus_b_family_macro_mae": 6.710086058664482,
+        "ci95_low": 6.247062611421048,
+        "ci95_high": 7.160699466092415,
+        "probability_a_better_than_b": 0.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "Flat PCA_minus_EMPR": {
+        "a_minus_b_family_macro_mae": 3.8475378672346743,
+        "ci95_low": 3.1622181835960985,
+        "ci95_high": 4.518448086873625,
+        "probability_a_better_than_b": 0.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      },
+      "HDMR_minus_EMPR": {
+        "a_minus_b_family_macro_mae": -2.8625481914298074,
+        "ci95_low": -3.223361766716751,
+        "ci95_high": -2.5187631830539354,
+        "probability_a_better_than_b": 1.0,
+        "family_count": 747,
+        "bootstrap_draws": 10000
+      }
+    }
+  },
+  "subgroup_metrics": {
+    "120": {
+      "Holes_EC": {
+        "n_samples": 3295,
+        "n_families": 110,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 15.807985571565093,
+            "rmse": 19.171418784515676,
+            "r2": 0.7736046236625054,
+            "bias": 15.785714944895972
+          },
+          "Flat PCA": {
+            "mae": 22.368281559588084,
+            "rmse": 27.26120450251472,
+            "r2": 0.5422281043498256,
+            "bias": 22.368281559588084
+          },
+          "HDMR": {
+            "mae": 22.82077976417714,
+            "rmse": 27.350533485482305,
+            "r2": 0.5392231530896814,
+            "bias": 22.82077976417714
+          },
+          "EMPR": {
+            "mae": 18.386076312707488,
+            "rmse": 23.013855083271164,
+            "r2": 0.6737595609602982,
+            "bias": 18.334162705370044
+          }
+        }
+      },
+      "Holes_HC": {
+        "n_samples": 2620,
+        "n_families": 131,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 5.7038221060562835,
+            "rmse": 10.480777824849419,
+            "r2": 0.27360151722723347,
+            "bias": 3.800497362508731
+          },
+          "Flat PCA": {
+            "mae": 5.945031422124437,
+            "rmse": 11.044097938517822,
+            "r2": 0.1934182385251464,
+            "bias": 2.682578926192378
+          },
+          "HDMR": {
+            "mae": 5.0493034641673855,
+            "rmse": 10.256002852882416,
+            "r2": 0.30442467898585635,
+            "bias": 1.3420127022920472
+          },
+          "EMPR": {
+            "mae": 12.96790571758888,
+            "rmse": 16.976358487042912,
+            "r2": -0.9057984704275135,
+            "bias": 11.607592196979152
+          }
+        }
+      },
+      "Holes_IC": {
+        "n_samples": 3936,
+        "n_families": 132,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 7.360728000959414,
+            "rmse": 9.616796614549814,
+            "r2": -0.812404633605168,
+            "bias": 7.248144608770811
+          },
+          "Flat PCA": {
+            "mae": 23.984174147591666,
+            "rmse": 28.566848134403532,
+            "r2": -14.992595520649976,
+            "bias": 23.984174147591666
+          },
+          "HDMR": {
+            "mae": 10.019602988963774,
+            "rmse": 12.67829409532603,
+            "r2": -2.150039102503783,
+            "bias": 9.930360275856078
+          },
+          "EMPR": {
+            "mae": 25.490436661736418,
+            "rmse": 29.74290590247646,
+            "r2": -16.336486892452754,
+            "bias": 25.490436661736418
+          }
+        }
+      },
+      "NoHoles_EC": {
+        "n_samples": 3284,
+        "n_families": 110,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 8.603208481968576,
+            "rmse": 11.040903794999885,
+            "r2": 0.8878542255131476,
+            "bias": 8.491412475411886
+          },
+          "Flat PCA": {
+            "mae": 16.01830876284423,
+            "rmse": 20.418873339610418,
+            "r2": 0.6164365524038007,
+            "bias": 15.993204237235782
+          },
+          "HDMR": {
+            "mae": 13.289534712074948,
+            "rmse": 16.69047733078284,
+            "r2": 0.743722087566411,
+            "bias": 13.179105159007035
+          },
+          "EMPR": {
+            "mae": 10.492994996313598,
+            "rmse": 14.04019519671532,
+            "r2": 0.8186490000297793,
+            "bias": 9.909827409087965
+          }
+        }
+      },
+      "NoHoles_HC": {
+        "n_samples": 2640,
+        "n_families": 132,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 5.227473906889524,
+            "rmse": 6.898848908939124,
+            "r2": 0.41050157667514475,
+            "bias": 5.111694814387189
+          },
+          "Flat PCA": {
+            "mae": 6.467178379372038,
+            "rmse": 8.746604822176652,
+            "r2": 0.052436352273978026,
+            "bias": 6.1103815626433216
+          },
+          "HDMR": {
+            "mae": 4.782312994252714,
+            "rmse": 6.959409586110099,
+            "r2": 0.4001064745298418,
+            "bias": 4.341204409368499
+          },
+          "EMPR": {
+            "mae": 10.601463361234151,
+            "rmse": 13.011727230151909,
+            "r2": -1.0970041092352685,
+            "bias": 10.601463361234151
+          }
+        }
+      },
+      "NoHoles_IC": {
+        "n_samples": 3960,
+        "n_families": 132,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 8.758481565038473,
+            "rmse": 10.944832145173109,
+            "r2": -0.3809507488694348,
+            "bias": 8.638296362570587
+          },
+          "Flat PCA": {
+            "mae": 23.95406578098107,
+            "rmse": 28.461547511102054,
+            "r2": -8.338497325579091,
+            "bias": 23.95406578098107
+          },
+          "HDMR": {
+            "mae": 12.68354020787726,
+            "rmse": 15.657015049013298,
+            "r2": -1.8260374782325033,
+            "bias": 12.454591584044069
+          },
+          "EMPR": {
+            "mae": 20.646669794885614,
+            "rmse": 24.365232231699625,
+            "r2": -5.84385956472161,
+            "bias": 20.646669794885614
+          }
+        }
+      }
+    },
+    "240": {
+      "Holes_EC": {
+        "n_samples": 3295,
+        "n_families": 110,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 15.16646689771269,
+            "rmse": 18.408522352505035,
+            "r2": 0.7912642180400041,
+            "bias": 15.156484597980537
+          },
+          "Flat PCA": {
+            "mae": 21.376467828546787,
+            "rmse": 25.66700435261146,
+            "r2": 0.5942024568660914,
+            "bias": 21.376467828546787
+          },
+          "HDMR": {
+            "mae": 13.018207088925438,
+            "rmse": 16.45301270145147,
+            "r2": 0.8332561170133999,
+            "bias": 12.9852637731663
+          },
+          "EMPR": {
+            "mae": 13.925630444897186,
+            "rmse": 17.670615402757917,
+            "r2": 0.807663196497233,
+            "bias": 13.887160438567738
+          }
+        }
+      },
+      "Holes_HC": {
+        "n_samples": 2620,
+        "n_families": 131,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 5.753972386844922,
+            "rmse": 10.292801794549401,
+            "r2": 0.2994242209048996,
+            "bias": 3.9561462590500125
+          },
+          "Flat PCA": {
+            "mae": 5.0636001397429995,
+            "rmse": 9.88200482247482,
+            "r2": 0.3542297674704795,
+            "bias": 1.4951435060534688
+          },
+          "HDMR": {
+            "mae": 4.695343923540225,
+            "rmse": 9.86435115877318,
+            "r2": 0.3565349733048131,
+            "bias": 2.1013366795270754
+          },
+          "EMPR": {
+            "mae": 13.096987333493981,
+            "rmse": 16.82981680449131,
+            "r2": -0.8730383785110547,
+            "bias": 11.69370254601494
+          }
+        }
+      },
+      "Holes_IC": {
+        "n_samples": 3936,
+        "n_families": 132,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 5.664676417233365,
+            "rmse": 7.488731234556983,
+            "r2": -0.09903314440928113,
+            "bias": 5.507568408389087
+          },
+          "Flat PCA": {
+            "mae": 15.97984631705375,
+            "rmse": 19.297553171471634,
+            "r2": -6.297914882809694,
+            "bias": 15.97984631705375
+          },
+          "HDMR": {
+            "mae": 4.678792026699474,
+            "rmse": 6.6013892124566595,
+            "r2": 0.1459860208395657,
+            "bias": 4.188643368321886
+          },
+          "EMPR": {
+            "mae": 7.9460365562103155,
+            "rmse": 10.0476444657279,
+            "r2": -0.978439707435182,
+            "bias": 7.7807119536901475
+          }
+        }
+      },
+      "NoHoles_EC": {
+        "n_samples": 3284,
+        "n_families": 110,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 7.833512750845429,
+            "rmse": 10.10032234735547,
+            "r2": 0.906147870355152,
+            "bias": 7.672980435294245
+          },
+          "Flat PCA": {
+            "mae": 14.63676739292231,
+            "rmse": 18.795417380964707,
+            "r2": 0.675004302256994,
+            "bias": 14.434442819704076
+          },
+          "HDMR": {
+            "mae": 5.891362831201594,
+            "rmse": 8.004048579100866,
+            "r2": 0.9410623120677604,
+            "bias": 5.198569171139896
+          },
+          "EMPR": {
+            "mae": 5.309281464671501,
+            "rmse": 7.424416760661237,
+            "r2": 0.9492894468096412,
+            "bias": 4.234335197440258
+          }
+        }
+      },
+      "NoHoles_HC": {
+        "n_samples": 2640,
+        "n_families": 132,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 4.902269587728128,
+            "rmse": 6.411659595193161,
+            "r2": 0.49082122191393207,
+            "bias": 4.7960345730339595
+          },
+          "Flat PCA": {
+            "mae": 5.701259671399119,
+            "rmse": 7.7411037513416945,
+            "r2": 0.25777572009256666,
+            "bias": 5.484557782091087
+          },
+          "HDMR": {
+            "mae": 4.693254361969768,
+            "rmse": 6.272574530380407,
+            "r2": 0.512672363320597,
+            "bias": 4.4879040249206215
+          },
+          "EMPR": {
+            "mae": 10.950806056400666,
+            "rmse": 13.1420417666328,
+            "r2": -1.1392181113708522,
+            "bias": 10.950806056400666
+          }
+        }
+      },
+      "NoHoles_IC": {
+        "n_samples": 3960,
+        "n_families": 132,
+        "methods": {
+          "Shared Tucker": {
+            "mae": 6.982817849583205,
+            "rmse": 9.042523834577949,
+            "r2": 0.05737424124715673,
+            "bias": 6.8136379813231205
+          },
+          "Flat PCA": {
+            "mae": 17.685391210191288,
+            "rmse": 21.31388311091916,
+            "r2": -4.237030925074012,
+            "bias": 17.60786454025477
+          },
+          "HDMR": {
+            "mae": 6.6416730570693305,
+            "rmse": 8.899033485556993,
+            "r2": 0.08705280006738958,
+            "bias": 6.364369350191487
+          },
+          "EMPR": {
+            "mae": 4.705492973093458,
+            "rmse": 7.209896670919464,
+            "r2": 0.4007361772649055,
+            "bias": 3.798840810691647
+          }
+        }
+      }
+    }
+  },
+  "runtime_seconds": 29.5879147000378
+}

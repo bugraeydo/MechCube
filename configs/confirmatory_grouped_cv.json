@@ -1,0 +1,11 @@
+{
+  "protocol": "five-fold load-family-grouped nested validation",
+  "outer_folds": 5,
+  "seed": 20260730,
+  "target": "K1_contour_1 / load_mpa",
+  "inverse_transform": "prediction_ratio * load_mpa",
+  "representations": ["Raw-660", "Tucker-120", "Tucker-240", "HDMR-240", "EMPR-DAS-240", "PCA-240"],
+  "predictor": "Ridge",
+  "ridge_alphas": [0.0001, 0.001, 0.01, 0.1, 1.0, 10.0, 100.0, 1000.0],
+  "fit_scope": "all scaling, representation bases, pair bases, and alpha selection use development data only"
+}

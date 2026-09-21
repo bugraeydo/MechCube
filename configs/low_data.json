@@ -1,0 +1,7 @@
+{
+  "split": "grouped_load_family_seed42",
+  "subset_seeds": [42042, 11111, 22222, 33333, 44444],
+  "training_family_fractions": [0.05, 0.10, 0.25, 0.50, 1.00],
+  "methods": ["Raw-660", "Tucker-120", "Tucker-240", "HDMR-240"],
+  "bootstrap_replicates": 20000
+}

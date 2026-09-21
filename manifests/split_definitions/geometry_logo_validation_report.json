@@ -1,0 +1,671 @@
+{
+  "seed": 42,
+  "strata": {
+    "NoHoles_EC": {
+      "name": "ood_geometry_noholes_ec_seed42",
+      "assignment_sha256": "ce88e5abb76ad3de02ac8dffa174e04425a059e93803da431a130ab8c009be37",
+      "counts": {
+        "train": {
+          "rows": 84294,
+          "fraction": 0.6890198546661326,
+          "strata": {
+            "Holes_EC": 16543,
+            "Holes_HC": 13735,
+            "Holes_IC": 20554,
+            "NoHoles_HC": 12860,
+            "NoHoles_IC": 20602
+          },
+          "unique_load_families": 3257,
+          "K1_min": -24.74,
+          "K1_max": 324.3,
+          "K1_mean": 74.82778641224286,
+          "K1_over_load_min": -1.2481818181818183,
+          "K1_over_load_max": 11.422,
+          "K1_over_load_mean": 5.436639270856947
+        },
+        "val": {
+          "rows": 18083,
+          "fraction": 0.14781059187994017,
+          "strata": {
+            "Holes_EC": 3552,
+            "Holes_HC": 2954,
+            "Holes_IC": 4412,
+            "NoHoles_HC": 2760,
+            "NoHoles_IC": 4405
+          },
+          "unique_load_families": 702,
+          "K1_min": -10.24,
+          "K1_max": 323.8,
+          "K1_mean": 70.56622038809932,
+          "K1_over_load_min": -0.5121428571428571,
+          "K1_over_load_max": 11.066666666666668,
+          "K1_over_load_mean": 5.094381716918075
+        },
+        "test": {
+          "rows": 19962,
+          "fraction": 0.1631695534539272,
+          "strata": {
+            "NoHoles_EC": 19962
+          },
+          "unique_load_families": 667,
+          "K1_min": 2.512,
+          "K1_max": 281.2,
+          "K1_mean": 94.13075508466086,
+          "K1_over_load_min": 2.5116666666666667,
+          "K1_over_load_max": 9.376923076923077,
+          "K1_over_load_mean": 6.073285203431124
+        }
+      },
+      "family_leakage": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "angle_blocks": {
+        "kind": "leave-one-geometry-stratum-out",
+        "test_stratum": "NoHoles_EC",
+        "train_validation_group": "load_family_id",
+        "remaining_train_val_ratios": {
+          "train": 0.8235294117647058,
+          "val": 0.17647058823529413
+        }
+      },
+      "family_overlap": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "npz_validation": {
+        "train": {
+          "row_count": 84294,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "val": {
+          "row_count": 18083,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "test": {
+          "row_count": 19962,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "passed": true
+      }
+    },
+    "NoHoles_HC": {
+      "name": "ood_geometry_noholes_hc_seed42",
+      "assignment_sha256": "d1160028d9476962c3b8643058276ff31a449c6d2318152eb6d0c16f95fc3d9a",
+      "counts": {
+        "train": {
+          "rows": 87879,
+          "fraction": 0.7183236743802058,
+          "strata": {
+            "Holes_EC": 16543,
+            "Holes_HC": 13735,
+            "Holes_IC": 20554,
+            "NoHoles_EC": 16445,
+            "NoHoles_IC": 20602
+          },
+          "unique_load_families": 3163,
+          "K1_min": -24.74,
+          "K1_max": 324.3,
+          "K1_mean": 80.45796842811137,
+          "K1_over_load_min": -1.2481818181818183,
+          "K1_over_load_max": 11.066666666666668,
+          "K1_over_load_mean": 5.498331219289899
+        },
+        "val": {
+          "rows": 18840,
+          "fraction": 0.15399831615429257,
+          "strata": {
+            "Holes_EC": 3552,
+            "Holes_HC": 2954,
+            "Holes_IC": 4412,
+            "NoHoles_EC": 3517,
+            "NoHoles_IC": 4405
+          },
+          "unique_load_families": 682,
+          "K1_min": -15.92,
+          "K1_max": 323.8,
+          "K1_mean": 77.58049729727175,
+          "K1_over_load_min": -0.5307999999999999,
+          "K1_over_load_max": 11.05,
+          "K1_over_load_mean": 5.298925598234233
+        },
+        "test": {
+          "rows": 15620,
+          "fraction": 0.1276780094655016,
+          "strata": {
+            "NoHoles_HC": 15620
+          },
+          "unique_load_families": 781,
+          "K1_min": 0.017663,
+          "K1_max": 228.4,
+          "K1_mean": 59.5671029153009,
+          "K1_over_load_min": 0.017642105263157893,
+          "K1_over_load_max": 11.422,
+          "K1_over_load_mean": 5.673052946531829
+        }
+      },
+      "family_leakage": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "angle_blocks": {
+        "kind": "leave-one-geometry-stratum-out",
+        "test_stratum": "NoHoles_HC",
+        "train_validation_group": "load_family_id",
+        "remaining_train_val_ratios": {
+          "train": 0.8235294117647058,
+          "val": 0.17647058823529413
+        }
+      },
+      "family_overlap": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "npz_validation": {
+        "train": {
+          "row_count": 87879,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "val": {
+          "row_count": 18840,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "test": {
+          "row_count": 15620,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "passed": true
+      }
+    },
+    "NoHoles_IC": {
+      "name": "ood_geometry_noholes_ic_seed42",
+      "assignment_sha256": "db4f671a6912c8002c22587c0f891ca26e99eb606d138d09e9c1c59fd9297931",
+      "counts": {
+        "train": {
+          "rows": 80137,
+          "fraction": 0.6550405022110692,
+          "strata": {
+            "Holes_EC": 16543,
+            "Holes_HC": 13735,
+            "Holes_IC": 20554,
+            "NoHoles_EC": 16445,
+            "NoHoles_HC": 12860
+          },
+          "unique_load_families": 3118,
+          "K1_min": -24.74,
+          "K1_max": 323.9,
+          "K1_mean": 81.19795511441157,
+          "K1_over_load_min": -1.2481818181818183,
+          "K1_over_load_max": 11.422,
+          "K1_over_load_mean": 5.862138473073556
+        },
+        "val": {
+          "rows": 17195,
+          "fraction": 0.14055207251980154,
+          "strata": {
+            "Holes_EC": 3552,
+            "Holes_HC": 2954,
+            "Holes_IC": 4412,
+            "NoHoles_EC": 3517,
+            "NoHoles_HC": 2760
+          },
+          "unique_load_families": 672,
+          "K1_min": -3.542,
+          "K1_max": 324.3,
+          "K1_mean": 79.17502823541727,
+          "K1_over_load_min": -0.11811111111111111,
+          "K1_over_load_max": 10.933333333333334,
+          "K1_over_load_mean": 5.763777073984583
+        },
+        "test": {
+          "rows": 25007,
+          "fraction": 0.20440742526912922,
+          "strata": {
+            "NoHoles_IC": 25007
+          },
+          "unique_load_families": 836,
+          "K1_min": -15.92,
+          "K1_max": 244.1,
+          "K1_mean": 63.75196483384652,
+          "K1_over_load_min": -0.5307999999999999,
+          "K1_over_load_max": 8.13888888888889,
+          "K1_over_load_mean": 4.1088637946045745
+        }
+      },
+      "family_leakage": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "angle_blocks": {
+        "kind": "leave-one-geometry-stratum-out",
+        "test_stratum": "NoHoles_IC",
+        "train_validation_group": "load_family_id",
+        "remaining_train_val_ratios": {
+          "train": 0.8235294117647058,
+          "val": 0.17647058823529413
+        }
+      },
+      "family_overlap": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "npz_validation": {
+        "train": {
+          "row_count": 80137,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "val": {
+          "row_count": 17195,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "test": {
+          "row_count": 25007,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "passed": true
+      }
+    },
+    "Holes_EC": {
+      "name": "ood_geometry_holes_ec_seed42",
+      "assignment_sha256": "7017423c2a18fa39fe06d39071ff5eb4d6c610c6217a6103b0870a905950170b",
+      "counts": {
+        "train": {
+          "rows": 84196,
+          "fraction": 0.6882188018538651,
+          "strata": {
+            "Holes_HC": 13735,
+            "Holes_IC": 20554,
+            "NoHoles_EC": 16445,
+            "NoHoles_HC": 12860,
+            "NoHoles_IC": 20602
+          },
+          "unique_load_families": 3254,
+          "K1_min": -24.74,
+          "K1_max": 286.6,
+          "K1_mean": 70.48147176399829,
+          "K1_over_load_min": -1.2481818181818183,
+          "K1_over_load_max": 11.066666666666668,
+          "K1_over_load_mean": 5.149639099758395
+        },
+        "val": {
+          "rows": 18048,
+          "fraction": 0.14752450158984462,
+          "strata": {
+            "Holes_HC": 2954,
+            "Holes_IC": 4412,
+            "NoHoles_EC": 3517,
+            "NoHoles_HC": 2760,
+            "NoHoles_IC": 4405
+          },
+          "unique_load_families": 701,
+          "K1_min": -15.92,
+          "K1_max": 279.9,
+          "K1_mean": 70.82738511026153,
+          "K1_over_load_min": -0.5307999999999999,
+          "K1_over_load_max": 11.422,
+          "K1_over_load_mean": 5.153340833681006
+        },
+        "test": {
+          "rows": 20095,
+          "fraction": 0.1642566965562903,
+          "strata": {
+            "Holes_EC": 20095
+          },
+          "unique_load_families": 671,
+          "K1_min": 3.344,
+          "K1_max": 324.3,
+          "K1_mean": 111.9716288131376,
+          "K1_over_load_min": 3.3433333333333333,
+          "K1_over_load_max": 10.811764705882354,
+          "K1_over_load_mean": 7.218023662901443
+        }
+      },
+      "family_leakage": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "angle_blocks": {
+        "kind": "leave-one-geometry-stratum-out",
+        "test_stratum": "Holes_EC",
+        "train_validation_group": "load_family_id",
+        "remaining_train_val_ratios": {
+          "train": 0.8235294117647058,
+          "val": 0.17647058823529413
+        }
+      },
+      "family_overlap": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "npz_validation": {
+        "train": {
+          "row_count": 84196,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "val": {
+          "row_count": 18048,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "test": {
+          "row_count": 20095,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "passed": true
+      }
+    },
+    "Holes_HC": {
+      "name": "ood_geometry_holes_hc_seed42",
+      "assignment_sha256": "d3763648d8563a8c86f53bb2269385bdd92d38f90c2a5801de169fe96b0707c9",
+      "counts": {
+        "train": {
+          "rows": 87004,
+          "fraction": 0.711171417127817,
+          "strata": {
+            "Holes_EC": 16543,
+            "Holes_IC": 20554,
+            "NoHoles_EC": 16445,
+            "NoHoles_HC": 12860,
+            "NoHoles_IC": 20602
+          },
+          "unique_load_families": 3119,
+          "K1_min": -15.92,
+          "K1_max": 323.8,
+          "K1_mean": 79.9092465503724,
+          "K1_over_load_min": -0.5307999999999999,
+          "K1_over_load_max": 11.422,
+          "K1_over_load_mean": 5.430325019827495
+        },
+        "val": {
+          "rows": 18646,
+          "fraction": 0.15241255854633437,
+          "strata": {
+            "Holes_EC": 3552,
+            "Holes_IC": 4412,
+            "NoHoles_EC": 3517,
+            "NoHoles_HC": 2760,
+            "NoHoles_IC": 4405
+          },
+          "unique_load_families": 672,
+          "K1_min": -1.784,
+          "K1_max": 324.3,
+          "K1_mean": 77.67127067263756,
+          "K1_over_load_min": -0.06153846153846154,
+          "K1_over_load_max": 10.811764705882354,
+          "K1_over_load_mean": 5.259856297897637
+        },
+        "test": {
+          "rows": 16689,
+          "fraction": 0.13641602432584868,
+          "strata": {
+            "Holes_HC": 16689
+          },
+          "unique_load_families": 835,
+          "K1_min": -24.74,
+          "K1_max": 221.3,
+          "K1_mean": 63.63100990358919,
+          "K1_over_load_min": -1.2481818181818183,
+          "K1_over_load_max": 11.066666666666668,
+          "K1_over_load_mean": 6.057727602604499
+        }
+      },
+      "family_leakage": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "angle_blocks": {
+        "kind": "leave-one-geometry-stratum-out",
+        "test_stratum": "Holes_HC",
+        "train_validation_group": "load_family_id",
+        "remaining_train_val_ratios": {
+          "train": 0.8235294117647058,
+          "val": 0.17647058823529413
+        }
+      },
+      "family_overlap": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "npz_validation": {
+        "train": {
+          "row_count": 87004,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "val": {
+          "row_count": 18646,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "test": {
+          "row_count": 16689,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "passed": true
+      }
+    },
+    "Holes_IC": {
+      "name": "ood_geometry_holes_ic_seed42",
+      "assignment_sha256": "db8875d0656b5ce11e31424b068ee2fd6d2078d6fa34c5a9c2d01dd2ae794d55",
+      "counts": {
+        "train": {
+          "rows": 80185,
+          "fraction": 0.6554328546089145,
+          "strata": {
+            "Holes_EC": 16543,
+            "Holes_HC": 13735,
+            "NoHoles_EC": 16445,
+            "NoHoles_HC": 12860,
+            "NoHoles_IC": 20602
+          },
+          "unique_load_families": 3119,
+          "K1_min": -24.74,
+          "K1_max": 324.3,
+          "K1_mean": 79.23106277462118,
+          "K1_over_load_min": -1.2481818181818183,
+          "K1_over_load_max": 11.066666666666668,
+          "K1_over_load_mean": 5.737338342371653
+        },
+        "val": {
+          "rows": 17188,
+          "fraction": 0.14049485446178242,
+          "strata": {
+            "Holes_EC": 3552,
+            "Holes_HC": 2954,
+            "NoHoles_EC": 3517,
+            "NoHoles_HC": 2760,
+            "NoHoles_IC": 4405
+          },
+          "unique_load_families": 671,
+          "K1_min": -10.24,
+          "K1_max": 319.4,
+          "K1_mean": 79.27546554776589,
+          "K1_over_load_min": -0.5121428571428571,
+          "K1_over_load_max": 11.422,
+          "K1_over_load_mean": 5.741999630567596
+        },
+        "test": {
+          "rows": 24966,
+          "fraction": 0.204072290929303,
+          "strata": {
+            "Holes_IC": 24966
+          },
+          "unique_load_families": 836,
+          "K1_min": -4.526,
+          "K1_max": 286.6,
+          "K1_mean": 69.97080243906112,
+          "K1_over_load_min": -0.1509,
+          "K1_over_load_max": 9.558333333333334,
+          "K1_over_load_mean": 4.521778814478502
+        }
+      },
+      "family_leakage": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "angle_blocks": {
+        "kind": "leave-one-geometry-stratum-out",
+        "test_stratum": "Holes_IC",
+        "train_validation_group": "load_family_id",
+        "remaining_train_val_ratios": {
+          "train": 0.8235294117647058,
+          "val": 0.17647058823529413
+        }
+      },
+      "family_overlap": {
+        "family_count": 4626,
+        "families_crossing_subsets": 0,
+        "sample_leaking_families": {}
+      },
+      "npz_validation": {
+        "train": {
+          "row_count": 80185,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "val": {
+          "row_count": 17188,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "test": {
+          "row_count": 24966,
+          "sample_ids_exact": true,
+          "index_ranges_valid": {
+            "raw": true,
+            "tucker": true,
+            "cp": true,
+            "hdmr": true,
+            "empr": true
+          }
+        },
+        "passed": true
+      }
+    }
+  }
+}

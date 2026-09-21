@@ -1,0 +1,192 @@
+{
+  "experiment": "stage-level representation efficiency benchmark",
+  "split": "grouped_load_family_seed42.npz",
+  "sample_counts": {
+    "train": 85645,
+    "validation": 18355,
+    "test": 18339
+  },
+  "dtype_for_model_inputs": "float32",
+  "methods": {
+    "Raw-660": {
+      "stages": {
+        "scaling_statistics": {
+          "seconds": 0.6907542999833822,
+          "rss_before_mb": 168.7734375,
+          "rss_after_mb": 700.984375,
+          "rss_change_mb": 532.21484375
+        },
+        "feature_materialization": {
+          "seconds": 0.927568499930203,
+          "rss_before_mb": 700.98828125,
+          "rss_after_mb": 1093.14453125,
+          "rss_change_mb": 392.15625
+        },
+        "ridge_fit_and_test_inference": {
+          "seconds": 6.492516099940985,
+          "rss_before_mb": 1093.14453125,
+          "rss_after_mb": 1105.640625,
+          "rss_change_mb": 12.49609375
+        }
+      },
+      "input_coefficients_per_sample": 660,
+      "input_bytes_per_sample_float32": 2640,
+      "shared_representation_metadata_values": 12,
+      "shared_representation_metadata_description": "six channel means and six channel scales",
+      "test_K1_metrics": {
+        "mae": 5.265766633628178,
+        "rmse": 7.958905497387369,
+        "r2": 0.9840000055059739,
+        "bias": -0.2783368515945887
+      },
+      "amortized_representation_values_per_sample": 660.0000980880994,
+      "total_stage_seconds": 8.11083889985457
+    },
+    "Tucker-240": {
+      "stages": {
+        "scaling_statistics": {
+          "seconds": 0.560282799997367,
+          "rss_before_mb": 797.62109375,
+          "rss_after_mb": 797.62109375,
+          "rss_change_mb": 0.00390625
+        },
+        "basis_fit": {
+          "seconds": 1.3359602999407798,
+          "rss_before_mb": 797.625,
+          "rss_after_mb": 797.8203125,
+          "rss_change_mb": 0.1953125
+        },
+        "projection": {
+          "seconds": 1.4605792000656947,
+          "rss_before_mb": 797.828125,
+          "rss_after_mb": 921.56640625,
+          "rss_change_mb": 123.73828125
+        },
+        "ridge_fit_and_test_inference": {
+          "seconds": 1.6620022000279278,
+          "rss_before_mb": 921.56640625,
+          "rss_after_mb": 920.828125,
+          "rss_change_mb": -0.73828125
+        }
+      },
+      "ranks": [
+        8,
+        10,
+        3
+      ],
+      "input_coefficients_per_sample": 240,
+      "input_bytes_per_sample_float32": 960,
+      "shared_representation_metadata_values": 218,
+      "shared_representation_metadata_breakdown": {
+        "retained_mode_basis_values": 206,
+        "channel_mean_scale_values": 12
+      },
+      "test_K1_metrics": {
+        "mae": 5.224497464558036,
+        "rmse": 7.878456503851849,
+        "r2": 0.9843218281481443,
+        "bias": -0.23005788974386762
+      },
+      "amortized_representation_values_per_sample": 240.00178193380688,
+      "total_stage_seconds": 5.018824500031769
+    },
+    "HDMR-240": {
+      "stages": {
+        "component_scaling_statistics": {
+          "seconds": 0.9269823000067845,
+          "rss_before_mb": 808.81640625,
+          "rss_after_mb": 807.0625,
+          "rss_change_mb": -1.75390625
+        },
+        "pair_basis_fit": {
+          "seconds": 1.1158951999386773,
+          "rss_before_mb": 807.0625,
+          "rss_after_mb": 807.37109375,
+          "rss_change_mb": 0.30859375
+        },
+        "component_projection": {
+          "seconds": 1.775134399998933,
+          "rss_before_mb": 807.37109375,
+          "rss_after_mb": 920.875,
+          "rss_change_mb": 113.50390625
+        },
+        "ridge_fit_and_test_inference": {
+          "seconds": 1.5989306999836117,
+          "rss_before_mb": 920.875,
+          "rss_after_mb": 923.12890625,
+          "rss_change_mb": 2.25390625
+        }
+      },
+      "pair_coefficient_allocation": {
+        "g12": 110,
+        "g13": 62,
+        "g23": 40
+      },
+      "input_coefficients_per_sample": 240,
+      "input_bytes_per_sample_float32": 960,
+      "shared_representation_metadata_values": 19120,
+      "shared_representation_metadata_breakdown": {
+        "retained_pair_basis_values": 18592,
+        "component_mean_scale_values": 528
+      },
+      "test_K1_metrics": {
+        "mae": 5.378773951618446,
+        "rmse": 8.181999125534919,
+        "r2": 0.9830904521619634,
+        "bias": -0.27806261490906226
+      },
+      "amortized_representation_values_per_sample": 240.15628703847506,
+      "total_stage_seconds": 5.4169425999280065
+    },
+    "PCA-240": {
+      "stages": {
+        "scaling_statistics": {
+          "seconds": 0.5292453999863937,
+          "rss_before_mb": 811.1171875,
+          "rss_after_mb": 811.27734375,
+          "rss_change_mb": 0.16015625
+        },
+        "basis_fit": {
+          "seconds": 1.4978332000318915,
+          "rss_before_mb": 811.27734375,
+          "rss_after_mb": 814.7578125,
+          "rss_change_mb": 3.48046875
+        },
+        "projection": {
+          "seconds": 1.262276399997063,
+          "rss_before_mb": 819.70703125,
+          "rss_after_mb": 931.73828125,
+          "rss_change_mb": 112.03125
+        },
+        "ridge_fit_and_test_inference": {
+          "seconds": 1.564934500027448,
+          "rss_before_mb": 931.73828125,
+          "rss_after_mb": 931.74609375,
+          "rss_change_mb": 0.0078125
+        }
+      },
+      "input_coefficients_per_sample": 240,
+      "input_bytes_per_sample_float32": 960,
+      "shared_representation_metadata_values": 159072,
+      "shared_representation_metadata_breakdown": {
+        "retained_pca_basis_values": 158400,
+        "flat_mean_values": 660,
+        "channel_mean_scale_values": 12
+      },
+      "retained_variance_fraction": 0.9287801805236741,
+      "test_K1_metrics": {
+        "mae": 7.846721791272165,
+        "rmse": 11.43818616532236,
+        "r2": 0.9669533486391824,
+        "bias": -0.7053442061917373
+      },
+      "amortized_representation_values_per_sample": 241.30025584645944,
+      "total_stage_seconds": 4.854289500042796
+    }
+  },
+  "notes": [
+    "RSS values are process working-set snapshots at stage boundaries, not sampled peak allocations.",
+    "Timings include feature materialization for train, validation and test.",
+    "Ridge stage includes train-only feature standardization, alpha selection, final fit and test inference."
+  ]
+}

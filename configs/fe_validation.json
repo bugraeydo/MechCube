@@ -1,0 +1,15 @@
+{
+  "solver": "Abaqus/Standard 2024",
+  "formulation": "2D plane stress",
+  "element": "CPS8R",
+  "youngs_modulus_mpa": 210000,
+  "poissons_ratio": 0.27,
+  "tip_partition_radii_mm": [2, 4],
+  "quarter_point_midnode_position": 0.25,
+  "contours": [1, 2, 3, 4],
+  "q_vector": "local crack direction",
+  "mesh_seeds_mm": {"coarse": 3.0, "reference": 2.0, "fine": 1.34},
+  "physical_cases": 18,
+  "principal_runs": 54,
+  "historical_worst_case": {"family": "Holes_HC", "angle_deg": 68, "load_mpa": 20, "crack_length_mm": 18}
+}

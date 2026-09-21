@@ -1,0 +1,45 @@
+{
+  "seed": 20260730,
+  "folds": {
+    "0": {
+      "train_samples": 78230,
+      "validation_samples": 19596,
+      "test_samples": 24513,
+      "train_families": 2958,
+      "validation_families": 741,
+      "test_families": 927
+    },
+    "1": {
+      "train_samples": 78239,
+      "validation_samples": 19606,
+      "test_samples": 24494,
+      "train_families": 2959,
+      "validation_families": 741,
+      "test_families": 926
+    },
+    "2": {
+      "train_samples": 78297,
+      "validation_samples": 19605,
+      "test_samples": 24437,
+      "train_families": 2961,
+      "validation_families": 741,
+      "test_families": 924
+    },
+    "3": {
+      "train_samples": 78282,
+      "validation_samples": 19597,
+      "test_samples": 24460,
+      "train_families": 2960,
+      "validation_families": 741,
+      "test_families": 925
+    },
+    "4": {
+      "train_samples": 78318,
+      "validation_samples": 19586,
+      "test_samples": 24435,
+      "train_families": 2961,
+      "validation_families": 741,
+      "test_families": 924
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "control_definition": {
+    "features": [
+      "geometry one-hot (EC, HC, IC)",
+      "has_holes",
+      "angle_deg / 75",
+      "crack_length_mm / 20"
+    ],
+    "target": "K1 / load_mpa",
+    "regressor": "degree-3 polynomial features followed by StandardScaler and Ridge",
+    "selection": "Ridge alpha selected on each fold's validation families; polynomial degree and load-normalized target fixed from the earlier grouped control",
+    "excluded_inputs": [
+      "stress fields",
+      "strain fields",
+      "decomposition coefficients",
+      "sample/case identifier",
+      "test-set statistics"
+    ]
+  },
+  "confirmatory_five_fold": {
+    "by_fold": {
+      "confirmatory_grouped_fold0": {
+        "mae": 0.8311438865543186,
+        "rmse": 3.3318358309980485,
+        "r2": 0.9971210758325725,
+        "p95_absolute_error": 2.162743099277736,
+        "p99_absolute_error": 4.042905769728802,
+        "maximum_absolute_error": 161.33035080371553,
+        "p95_underprediction": 1.731861680665224,
+        "bias": -0.1098461295503437
+      },
+      "confirmatory_grouped_fold1": {
+        "mae": 0.6825491927134323,
+        "rmse": 1.0984152243107916,
+        "r2": 0.9996937520486329,
+        "p95_absolute_error": 2.128495992576253,
+        "p99_absolute_error": 3.5080411427533145,
+        "maximum_absolute_error": 21.296774230945115,
+        "p95_underprediction": 1.6497075410497646,
+        "bias": -0.04436559445660226
+      },
+      "confirmatory_grouped_fold2": {
+        "mae": 0.7761541045077113,
+        "rmse": 2.1974300709426298,
+        "r2": 0.9987527636957233,
+        "p95_absolute_error": 2.2435008577377604,
+        "p99_absolute_error": 4.0661606669133805,
+        "maximum_absolute_error": 96.9800044291014,
+        "p95_underprediction": 1.5634988469533035,
+        "bias": -0.015070507541360793
+      },
+      "confirmatory_grouped_fold3": {
+        "mae": 0.7782586877760047,
+        "rmse": 2.1478908763605333,
+        "r2": 0.9988110900377177,
+        "p95_absolute_error": 2.1952118838161714,
+        "p99_absolute_error": 3.894784975786649,
+        "maximum_absolute_error": 72.20060634586429,
+        "p95_underprediction": 1.564382743572395,
+        "bias": 0.07826808441116119
+      },
+      "confirmatory_grouped_fold4": {
+        "mae": 0.7141963142136021,
+        "rmse": 1.4058610861095424,
+        "r2": 0.9994875017912258,
+        "p95_absolute_error": 2.1292426176060153,
+        "p99_absolute_error": 3.643343356078384,
+        "maximum_absolute_error": 45.416445332803114,
+        "p95_underprediction": 1.5879142647260283,
+        "bias": 0.031037434277261543
+      }
+    },
+    "fold_macro": {
+      "mae": 0.7564604371530138,
+      "rmse": 2.036286617744309,
+      "r2": 0.9987732366811745,
+      "p95_absolute_error": 2.171838890202787,
+      "p99_absolute_error": 3.8310471822521057,
+      "maximum_absolute_error": 79.44483622848588,
+      "p95_underprediction": 1.6194730153933428,
+      "bias": -0.011995342571976807
+    },
+    "field_fold_macro_mae": {
+      "Raw-660": 5.09124459931564,
+      "Tucker-120": 5.260569326008069,
+      "Tucker-240": 5.0750778286421525,
+      "HDMR-240": 5.127677035018176,
+      "PCA-240": 7.899752048107253,
+      "EMPR-240": 5.817777291205309
+    }
+  },
+  "angle_extrapolation": {
+    "parameter_only": {
+      "mae": 5.300691575264736,
+      "rmse": 8.032654722586846,
+      "r2": 0.9444232747477356,
+      "p95_absolute_error": 15.128014638470335,
+      "p99_absolute_error": 23.993652512872877,
+      "maximum_absolute_error": 180.72291699319976,
+      "p95_underprediction": 15.007319500208272,
+      "bias": -2.0008745213204073
+    }
+  },
+  "six_fold_held_out_geometry": {
+    "by_fold": {
+      "ood_geometry_noholes_ec_seed42": {
+        "mae": 5.606267468052303,
+        "rmse": 7.5391274103921635,
+        "r2": 0.9844565741667056,
+        "p95_absolute_error": 15.872398110750645,
+        "p99_absolute_error": 20.737061731189687,
+        "maximum_absolute_error": 26.59034354916841,
+        "p95_underprediction": 9.579366674853455,
+        "bias": 2.221883639351474
+      },
+      "ood_geometry_noholes_hc_seed42": {
+        "mae": 9.749100829238012,
+        "rmse": 12.638011174830979,
+        "r2": 0.9323770495016229,
+        "p95_absolute_error": 25.125320055830663,
+        "p99_absolute_error": 31.007545983788784,
+        "maximum_absolute_error": 124.75307665372043,
+        "p95_underprediction": 25.125320055830663,
+        "bias": -9.734070399025741
+      },
+      "ood_geometry_noholes_ic_seed42": {
+        "mae": 7.504666359585083,
+        "rmse": 10.444404482579314,
+        "r2": 0.9612632988109792,
+        "p95_absolute_error": 23.665881443047766,
+        "p99_absolute_error": 29.941765852143366,
+        "maximum_absolute_error": 59.6985998425495,
+        "p95_underprediction": 8.805988699424164,
+        "bias": 3.829908331093781
+      },
+      "ood_geometry_holes_ec_seed42": {
+        "mae": 12.455595852166947,
+        "rmse": 14.515735705290288,
+        "r2": 0.9577311596825155,
+        "p95_absolute_error": 25.716151473351886,
+        "p99_absolute_error": 28.491556572074582,
+        "maximum_absolute_error": 31.70207748713412,
+        "p95_underprediction": 25.716151473351886,
+        "bias": -12.455595852166947
+      },
+      "ood_geometry_holes_hc_seed42": {
+        "mae": 5.495565745953247,
+        "rmse": 7.588223555795499,
+        "r2": 0.9809990833457606,
+        "p95_absolute_error": 11.213244191511214,
+        "p99_absolute_error": 15.689103796405165,
+        "maximum_absolute_error": 174.32138972964108,
+        "p95_underprediction": 11.16255428706487,
+        "bias": -5.379981919918869
+      },
+      "ood_geometry_holes_ic_seed42": {
+        "mae": 4.4123611280352995,
+        "rmse": 5.8957536023951675,
+        "r2": 0.991323505716418,
+        "p95_absolute_error": 11.290883522139143,
+        "p99_absolute_error": 15.850613834277258,
+        "maximum_absolute_error": 69.92355894796603,
+        "p95_underprediction": 10.528833835393915,
+        "bias": 0.15210857297592517
+      }
+    },
+    "fold_macro": {
+      "mae": 7.537259563838482,
+      "rmse": 9.77020932188057,
+      "r2": 0.968025111870667,
+      "p95_absolute_error": 18.813979799438552,
+      "p99_absolute_error": 23.619607961646476,
+      "maximum_absolute_error": 81.16484103502994,
+      "p95_underprediction": 15.153035837653157,
+      "bias": -3.560957937948396
+    },
+    "field_fold_macro_mae": {
+      "Raw-660": 6.122557419253709,
+      "Tucker-120": 6.084901295747232,
+      "Tucker-240": 6.0142472253563595,
+      "HDMR-240": 6.201662258661809,
+      "PCA-240": 8.330475689002839,
+      "EMPR-240": 7.580601456296644
+    }
+  },
+  "interpretation": [
+    "Within the sampled design grid, geometry/angle/length parameters almost determine K1/load, so parameter-only interpolation is much easier than learning K1 from noisy nodal fields.",
+    "The parameter-only advantage does not persist under held-out geometry; field representations contain transferable response information that the explicit design parameters alone cannot reconstruct.",
+    "The decomposition claim should therefore concern compact field representation, sample efficiency and transfer\u2014not universal superiority over a response-surface model on the same design grid."
+  ]
+}

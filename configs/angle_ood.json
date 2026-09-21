@@ -1,0 +1,6 @@
+{
+  "split": "ood_angle_extrapolation",
+  "target": "K1_contour_1 / load_mpa",
+  "methods": ["Raw-660", "Tucker-240", "HDMR-240", "EMPR-DAS-240", "PCA-240", "Parameter-only"],
+  "metric": "sample-weighted physical-unit test MAE"
+}

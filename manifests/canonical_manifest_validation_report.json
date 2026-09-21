@@ -1,0 +1,12 @@
+{
+  "row_count": 122339,
+  "unique_sample_ids": 122339,
+  "duplicate_sample_ids": 0,
+  "representations": ["raw", "tucker", "cp", "hdmr", "empr"],
+  "all_representation_sample_sets_aligned": true,
+  "raw_shape": [122339, 110, 6],
+  "legacy_packed_decomposition_shape": [122339, 3, 11, 10],
+  "odb_available_count": 63582,
+  "all_checks_passed": true,
+  "note": "Sanitized summary of the original validation report; local source paths are intentionally omitted."
+}

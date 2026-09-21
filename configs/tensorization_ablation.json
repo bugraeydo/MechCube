@@ -1,0 +1,7 @@
+{
+  "split": "grouped_load_family_seed42",
+  "method": "Tucker-240 + Ridge",
+  "layouts": ["11x10", "10x11", "5x22", "2x55", "fixed_random_permutation_11x10"],
+  "permutation_seed": 20260730,
+  "interpretation": "extraction-order sensitivity; not evidence of physical node adjacency"
+}

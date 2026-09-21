@@ -1,0 +1,15 @@
+name: mechcube
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - scikit-learn>=1.3
+  - matplotlib>=3.7
+  - pandas>=2.0
+  - joblib>=1.3
+  - pytest>=7.4
+  - pip
+  - pip:
+      - ruff>=0.6,<1
+

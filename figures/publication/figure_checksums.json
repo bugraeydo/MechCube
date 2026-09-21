@@ -1,0 +1,18 @@
+{
+  "confirmatory_grouped_five_fold.png": {
+    "bytes": 108394,
+    "sha256": "101e5770545cd35b16f0433fee7404825bb796ee6a53a6764d23b1bbdd3d108a"
+  },
+  "repeated_low_data_five_seeds.png": {
+    "bytes": 183941,
+    "sha256": "2bc1a0274257e36fe06295420ce588b07ef1180e31c74d950c00ae6c6d3944a7"
+  },
+  "six_fold_geometry_logo.png": {
+    "bytes": 200104,
+    "sha256": "2bad07e16e1d39114939a6b8b10670eb612b85238015f01041014ff8354f0136"
+  },
+  "tensorization_shape_ablation.png": {
+    "bytes": 64641,
+    "sha256": "605212d9c2228d46c1e42de46ea2eeac47493b7f2aec5fe9fa7aed1a4909ffcc"
+  }
+}
