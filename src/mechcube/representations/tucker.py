@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 import numpy as np
+from tensorly.tenalg import multi_mode_dot
 
 
 @dataclass
@@ -35,9 +36,10 @@ class TrainingTucker:
             raise RuntimeError("fit must be called before transform")
         x = np.asarray(values, dtype=np.float64)
         u0, u1, u2 = self.bases_
-        core = np.einsum("bijk,ia,jc,kd->bacd", x, u0, u1, u2, optimize=True)
+        # TensorLy performs the three mode projections. The bases are shared
+        # training-only HOSVD bases, not decompositions fitted per sample.
+        core = multi_mode_dot(x, (u0.T, u1.T, u2.T), modes=(1, 2, 3))
         return core.reshape(x.shape[0], -1)
 
     def fit_transform(self, training: np.ndarray) -> np.ndarray:
         return self.fit(training).transform(training)
-

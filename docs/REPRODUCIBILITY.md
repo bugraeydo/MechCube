@@ -4,6 +4,10 @@
 
 Applied-load normalization precedes every representation: `G/sigma` and `K_I/sigma` are formed first, and physical predictions are recovered with `sigma * prediction_ratio`. All potentially leaking statistics and bases are training-only. See `EXPERIMENT_PROTOCOLS.md` and the exact audited sources in `scripts/controlled/`.
 
+Library ownership and the direct-library versus paper-scale vectorized boundary
+are documented in `LIBRARY_BACKENDS.md`. Backend equivalence values are stored in
+`results/audits/library_backend_equivalence.json`.
+
 ## Paper-to-code map
 
 | Paper result | Config | Script/source | Required input | Stored/generated output |
@@ -35,4 +39,3 @@ pytest
 ## Data-dependent reruns
 
 Large inputs and per-sample predictions are withheld from Git. Restore files according to `docs/DATA_DESCRIPTION.md` and verify them against `manifests/checksums/data_checksums.csv`. Do not substitute newly generated predictions when auditing the published values.
-

@@ -1,75 +1,73 @@
 # MechCube
 
-Structured tensor representations of finite-element crack-tip fields for stress intensity factor prediction.
+Code and compact evidence for the first MechCube/EAAI manuscript, **“MechCube:
+Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields for Stress
+Intensity Factor Prediction.”** Paper B/Engineering Fracture Mechanics material is
+not part of this repository.
 
-This repository is the private peer-review code base for the manuscript **“MechCube: Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields for Stress Intensity Factor Prediction.”** It contains the controlled first-paper analysis code, compact result summaries, split definitions, representative finite-element validation utilities, and publication-figure artifacts. It does not contain Paper B/EFM experiments or the full 122,339-record benchmark arrays.
+The central pipeline is:
 
-## Overview
+`FE field -> divide field and K_I by load -> build representation -> Ridge -> restore physical units`
 
-MechCube treats six-channel finite-element crack-tip stress/strain fields as extraction-order tensors, constructs compact representations, and predicts the Mode-I stress intensity factor with a matched Ridge model:
+## What is implemented by which library?
 
-`FE field -> divide field and K_I by applied load -> fit representation on training data -> Ridge -> multiply prediction by load`
+| Part | Library used | Role in this repository |
+|---|---|---|
+| HDMR | HDMRLib 1.0.0 | canonical order-2 HDMR definition |
+| EMPR-DAS | HDMRLib 1.0.0 | canonical order-2 EMPR with sample-adaptive DAS supports |
+| Tucker | TensorLy 0.9.0 | tensor mode projections using a shared training-only HOSVD basis |
+| PCA | scikit-learn | unstructured negative control |
+| Prediction | scikit-learn `Ridge` | matched predictor for every primary representation |
+| Historical CNN | PyTorch | legacy experiment only; not in the controlled ranking |
 
-The `11 x 10` organization preserves extraction order; it is not claimed to be a verified physical node grid.
+HDMRLib is the scientific reference. The full 122,339-sample runs use visibly
+named, batched NumPy equivalents because one Python decomposition object per
+sample is much slower. Tests compare both paths, and the recorded maximum
+differences are approximately `2.84e-14` (HDMR) and `1.69e-15` (EMPR-DAS). See
+[`docs/LIBRARY_BACKENDS.md`](docs/LIBRARY_BACKENDS.md) for the exact boundary.
 
-## Main representations
-
-- **Raw-660:** all 110 locations and six channels.
-- **Tucker-120:** training-only HOSVD with rank `(4, 10, 3)`.
-- **Tucker-240:** training-only HOSVD with rank `(8, 10, 3)`.
-- **HDMR-240:** 28 main-effect entries plus 212 training-only pair-branch coordinates.
-- **EMPR-DAS-240:** sample-specific DAS supports, 28 `g0/g1/g2/g3` entries, and 212 training-only `g12/g13/g23` coordinates.
-- **PCA-240:** matched unstructured negative control.
-- **Parameter-only:** degree-3 polynomial Ridge control using geometry, hole state, angle, and crack length.
-
-Historical CNN and fixed-rank CP code is isolated under `legacy/` and is not part of the controlled ranking.
-
-## Key methodological principles
-
-- Split by load family so all load levels of a physical family remain together.
-- Divide fields and targets by applied load before any representation is fitted.
-- Fit means, scales, Tucker/PCA/pair bases, and Ridge hyperparameters on development data only.
-- Use the same Ridge prediction protocol for the primary representation comparison.
-- Report grouped, low-data, held-out-angle, and six-stratum geometry-transfer results separately.
-- Treat the 54-run Abaqus campaign as representative validation, not full-corpus convergence proof.
-
-## Repository structure
-
-- `src/mechcube/`: reusable normalization, representation, split-safety, and metric utilities.
-- `scripts/`: user-facing entry points and audited V4 source snapshots in `scripts/controlled/`.
-- `configs/`: machine-readable definitions of the locked protocols.
-- `manifests/`: schema, compact split definitions, validation metadata, and excluded-data checksums.
-- `results/`: small summaries and regression fixtures; per-sample predictions are excluded.
-- `figures/`: publication PNGs and figure-generation provenance.
-- `fe_validation/`: Abaqus model generation, ODB extraction, configs, summaries, and analysis scripts.
-- `legacy/`: explicitly historical CNN, CP, and preprocessing sources.
-- `docs/`: reproducibility, data, provenance, protocol, FE, and limitations documentation.
-- `tests/`: lightweight unit and manuscript-result regression checks.
-
-## Installation
-
-Conda:
-
-```bash
-conda env create -f environment/environment.yml
-conda activate mechcube
-python -m pip install -e .
-pytest
-```
-
-Pip:
+## Install and run the small example
 
 ```bash
 python -m venv .venv
-# Activate the environment for your shell, then:
-python -m pip install -r environment/requirements.txt
-python -m pip install -e .
+# Activate .venv for your shell, then:
+python -m pip install -e ".[test]"
+python examples/minimal_pipeline.py
 pytest
 ```
 
-## Quick start
+The example creates synthetic `11 x 10 x 6` fields and runs direct HDMRLib,
+TensorLy, scikit-learn PCA, and scikit-learn Ridge calls. It is an API smoke test,
+not a manuscript result.
 
-Recreate audit tables and verify publication figures without ML retraining:
+## Representations in the paper
+
+- **Raw-660:** all 110 extraction-order locations and six channels.
+- **Tucker-120/240:** one shared HOSVD basis fitted only on training tensors.
+- **HDMR-240:** 28 main-effect entries plus 212 training-only pair coordinates.
+- **EMPR-DAS-240:** sample-adaptive DAS supports with the same 28+212 policy.
+- **PCA-240:** matched unstructured negative control.
+- **Parameter-only:** degree-3 polynomial Ridge control.
+
+The `11 x 10` organization preserves extraction order; it is not presented as a
+verified physical node grid.
+
+## Repository map
+
+- `src/mechcube/` — small, readable, library-backed API.
+- `examples/minimal_pipeline.py` — data-free end-to-end example.
+- `scripts/controlled/` — audited paper-scale source snapshots and optimized batch paths.
+- `configs/` — locked grouped, low-data, OOD, tensorization, and FE protocols.
+- `results/` — compact summaries and regression fixtures, not large predictions.
+- `figures/` — publication figures and generation provenance.
+- `fe_validation/` — separate Abaqus model/extraction/validation workflow.
+- `legacy/` — historical CNN and fixed-rank CP sources; excluded from primary claims.
+- `docs/` — data, provenance, backend, protocol, and reproducibility details.
+
+## Reproduce stored paper evidence
+
+No training is required to rebuild the stored tables/figures and check the locked
+manuscript values:
 
 ```bash
 python scripts/reproduce_tables.py
@@ -77,39 +75,22 @@ python scripts/reproduce_figures.py
 pytest tests/test_result_regression.py
 ```
 
-Validate a locally supplied canonical manifest:
+A full ML rerun requires the excluded benchmark arrays, canonical manifest, and
+split archives listed in `manifests/checksums/data_checksums.csv`. Their expected
+layout is documented in [`docs/DATA_DESCRIPTION.md`](docs/DATA_DESCRIPTION.md).
+The paper-to-code map is [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
-```bash
-python scripts/validate_manifest.py data_external/canonical_manifest.csv
-```
+## Scientific safeguards
 
-For a controlled ML rerun, place the two raw arrays and split archives under `data_external/` as documented in `docs/DATA_DESCRIPTION.md`, set `MECHCUBE_DATA_ROOT` if using another location, then run an entry point such as:
+- Load families remain intact across splits.
+- Field/target load normalization precedes representation fitting.
+- Means, scales, decomposition bases, and Ridge hyperparameters are training-only.
+- Every representation uses the same Ridge prediction protocol.
+- The 54-run Abaqus campaign is representative validation, not full-corpus convergence proof.
 
-```bash
-python scripts/run_grouped_cv.py --split data_external/splits/confirmatory_grouped_cv/confirmatory_grouped_fold0.npz --output results/generated/fold0.json
-```
+## Data, Abaqus, and licensing
 
-## Reproducing the paper
-
-1. **Tables/figures from stored summaries:** no large data or retraining required; use `scripts/reproduce_tables.py`, `scripts/reproduce_figures.py`, and the regression tests.
-2. **ML experiments:** requires the withheld benchmark arrays, canonical manifest, and split NPZ files listed in `manifests/checksums/data_checksums.csv`.
-3. **Abaqus validation:** requires a separately licensed Abaqus/Standard 2024 installation; see `fe_validation/README.md`.
-
-The paper-to-code map and exact expected values are in `docs/REPRODUCIBILITY.md`.
-
-## Data
-
-The full historical benchmark, large NumPy arrays, per-sample prediction archives, Abaqus ODBs, and checkpoints are not stored in Git. Their schemas, logical locations, provenance boundaries, and checksums are documented in `DATA_INVENTORY.md`, `docs/DATA_DESCRIPTION.md`, and `manifests/checksums/data_checksums.csv`. No claim is made that these research data are currently public or redistributable.
-
-## Abaqus requirement
-
-Only `fe_validation/` requires Abaqus. Set `MECHCUBE_ABAQUS_COMMAND` when `abaqus` is not on `PATH`. Normal tests and CI never install or invoke Abaqus.
-
-## Citation
-
-Citation metadata are provided in `CITATION.cff`. No DOI has been assigned.
-
-## License
-
-Licensing and redistribution review is pending. `LICENSE_PENDING.md` is a notice, not a software license.
-
+Large arrays, per-sample predictions, checkpoints, and Abaqus ODBs are excluded
+from Git. Only `fe_validation/` requires a separately licensed Abaqus/Standard
+2024 installation. Citation metadata are in `CITATION.cff`; licensing and
+redistribution review remains pending as described in `LICENSE_PENDING.md`.

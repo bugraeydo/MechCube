@@ -9,6 +9,8 @@ description = "Structured tensor representations of finite-element crack-tip fie
 requires-python = ">=3.10"
 dependencies = [
   "numpy>=1.24,<3",
+  "hdmrlib==1.0.0",
+  "tensorly==0.9.0",
   "scikit-learn>=1.3,<2",
   "matplotlib>=3.7,<4",
   "pandas>=2.0,<3",
@@ -17,6 +19,7 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest>=7.4,<9", "ruff>=0.6,<1"]
+legacy-cnn = ["torch>=2.2,<3"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -29,4 +32,3 @@ markers = ["abaqus: requires a separately licensed Abaqus installation"]
 [tool.ruff]
 line-length = 100
 target-version = "py310"
-

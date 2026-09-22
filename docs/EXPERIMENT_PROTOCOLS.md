@@ -30,6 +30,11 @@ The following are fitted using outer-training/development samples only: channel 
 
 The controlled EMPR path is distinct from the historical normalized-ones-support CNN path under `legacy/`.
 
+The readable API evaluates HDMR and EMPR through HDMRLib distribution 1.0.0,
+projects Tucker cores with TensorLy 0.9.0, and uses scikit-learn for PCA and
+Ridge. The controlled large-array snapshots use algebraically equivalent batched
+operations; see `LIBRARY_BACKENDS.md` and the numerical audit record.
+
 ## Evaluation protocols
 
 - **Grouped confirmatory:** five deterministic outer folds at load-family level; a grouped validation subset selects Ridge alpha.
@@ -41,4 +46,3 @@ The controlled EMPR path is distinct from the historical normalized-ones-support
 ## Metric aggregation
 
 The Table 2 sample-weighted MAE is the mean of five fold-level sample MAEs. Its family-macro column first averages absolute error within each held-out load family, then averages families in each fold, then averages folds. The paired Tucker-240 minus Raw-660 contrast is a load-family-level contrast with hierarchical resampling.
-

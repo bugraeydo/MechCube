@@ -1,6 +1,6 @@
 # Repository source audit
 
-Paths in the **Original source** column are relative to the original MechCube working roots. “Direct V4” means the file directly generated, summarized, or implemented a reported V4 result; “supporting” means it defines inputs/provenance or is a clean repository interface. Only path configuration was adapted during migration.
+Paths in the **Original source** column are relative to the original MechCube working roots. “Direct V4” means the file directly generated, summarized, or implemented a reported V4 result; “supporting” means it defines inputs/provenance or is a clean repository interface. Path configuration was adapted during migration. For readability, `run_four_method_compact_ridge.py` now delegates its unchanged batched HDMR/EMPR equations to the named functions in `src/mechcube/representations/`; equivalence to the original source and HDMRLib is covered by tests and `results/audits/library_backend_equivalence.json`.
 
 ## Controlled experiment and reporting sources
 
@@ -12,7 +12,7 @@ Paths in the **Original source** column are relative to the original MechCube wo
 | `scripts/controlled/build_all_geometry_ood_splits.py` | `revision_experiments/scripts/build_all_geometry_ood_splits.py` | Six geometry-stratum folds | Yes |
 | `scripts/controlled/run_shared_tucker_core_pareto.py` | `revision_experiments/scripts/run_shared_tucker_core_pareto.py` | Raw access, load normalization, Tucker/PCA bases, Ridge utilities | Yes; imported by controlled runs |
 | `scripts/controlled/run_raw660_ridge.py` | `revision_experiments/scripts/run_raw660_ridge.py` | Raw-660 confirmatory predictions | Yes |
-| `scripts/controlled/run_four_method_compact_ridge.py` | `revision_experiments/scripts/run_four_method_compact_ridge.py` | Tucker/HDMR/EMPR-DAS/PCA matched comparison | Yes |
+| `scripts/controlled/run_four_method_compact_ridge.py` | `revision_experiments/scripts/run_four_method_compact_ridge.py` | Tucker/HDMR/EMPR-DAS/PCA matched comparison; imports audited public batch functions | Yes |
 | `scripts/controlled/run_raw_pca_baselines.py` | `revision_experiments/scripts/run_raw_pca_baselines.py` | Independent Raw/PCA audit implementation | Supporting cross-check |
 | `scripts/controlled/run_parameter_baselines.py` | `revision_experiments/scripts/run_parameter_baselines.py` | Parameter-only polynomial Ridge | Yes |
 | `scripts/controlled/run_repeated_low_data.py` | `revision_experiments/scripts/run_repeated_low_data.py` | Nested-family low-data experiment | Yes |
@@ -66,11 +66,13 @@ The following are new migration/reproducibility code. Their scientific formulas 
 | `scripts/validate_manifest.py` | Canonical schema and validation report | Lightweight structural validation | No |
 | `scripts/reproduce_tables.py`, `reproduce_figures.py` | V4 summaries and publication figures | No-training audit/reproduction | No |
 | `src/mechcube/preprocessing/*.py` | `run_shared_tucker_core_pareto.py` and split builders | Load normalization, extraction-order tensorization, leakage checks | No |
-| `src/mechcube/representations/raw.py`, `tucker.py`, `pca.py` | `run_shared_tucker_core_pareto.py` | Reusable controlled representation utilities | No |
-| `src/mechcube/representations/hdmr.py`, `empr.py` | `run_four_method_compact_ridge.py` | Reusable 28+212 feature construction | No |
+| `src/mechcube/representations/raw.py`, `tucker.py`, `pca.py` | `run_shared_tucker_core_pareto.py`; TensorLy 0.9.0; scikit-learn PCA | Readable controlled representation utilities | No |
+| `src/mechcube/representations/hdmr.py`, `empr.py` | `run_four_method_compact_ridge.py`; HDMRLib distribution 1.0.0 | Direct library references plus audited batched 28+212 construction | No |
+| `src/mechcube/models/ridge.py` | Controlled scikit-learn Ridge calls | Minimal matched-predictor helper | No |
+| `examples/minimal_pipeline.py` | Public APIs above | Synthetic, data-free smoke example | No |
 | `src/mechcube/metrics/aggregation.py` | Confirmatory summary and Table 2 aggregation audit | Sample/family metrics | No |
 | package `__init__.py` files | New migration files | Namespace/version metadata | No |
-| `tests/test_preprocessing.py`, `test_tucker.py`, `test_hdmr.py`, `test_empr.py`, `test_metrics.py` | Controlled formulas and protocol invariants | Unit tests | No |
+| `tests/test_preprocessing.py`, `test_tucker.py`, `test_hdmr.py`, `test_empr.py`, `test_pca.py`, `test_models.py`, `test_metrics.py` | Controlled formulas, library equivalence, and protocol invariants | Unit tests | No |
 | `tests/test_result_regression.py` | V4 Tables 2--7 and Figure 8 | Published-value drift protection | No |
 | `tests/test_abaqus_optional.py` | FE environment requirement | CI-safe Abaqus skip check | No |
 
@@ -80,4 +82,3 @@ The following are new migration/reproducibility code. Their scientific formulas 
 - Polar, mixed-mode, factorial-polar, mesh-transfer, DIC, sparse-field, and completion scripts/results.
 - `final_reviewer_closure_v1/**`, `reviewer_proof_robustness_v1/**`, and unrelated `agentic-cad-siad-demo/**`.
 - Exploratory neural architectures and superseded physics-clean branches not used in the V4 reported tables.
-

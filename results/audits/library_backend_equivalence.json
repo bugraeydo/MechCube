@@ -1,0 +1,28 @@
+{
+  "scope": "first MechCube/EAAI manuscript only",
+  "hdmrlib_distribution_version": "1.0.0",
+  "experiment_checkout_module_version": "0.1.2",
+  "version_note": "The experiment checkout's pyproject and NumPy backend match distribution 1.0.0; its hdmrlib.__version__ string is stale. PyPI 0.1.2 is not equivalent.",
+  "backend": "numpy",
+  "HDMR": {
+    "reference_call": "HDMR(tensor, order=2, weight='average', supports='ones')",
+    "audit_sample_count": 100,
+    "maximum_vectorized_vs_library_abs_difference": 2.842170943040401e-14,
+    "source_report": "revision_experiments/data/hdmrlib_corrected_hdmr/build_report.json"
+  },
+  "EMPR_DAS": {
+    "reference_call": "EMPR(tensor, order=2, supports='das')",
+    "input": "raw tensor divided by load_mpa before decomposition",
+    "audit_sample_count": 100,
+    "maximum_vectorized_vs_library_abs_difference": 1.6930901125533637e-15,
+    "source_report": "revision_experiments/data/hdmrlib_empr_das_preload_normalized/build_report.json"
+  },
+  "repository_smoke_revalidation": {
+    "random_seed": 20260923,
+    "sample_count": 3,
+    "HDMR_maximum_abs_difference": 3.885780586188048e-16,
+    "EMPR_DAS_maximum_abs_difference": 8.326672684688674e-17,
+    "TensorLy_projection_maximum_abs_difference": 4.440892098500626e-16
+  },
+  "note": "Absolute source paths and large generated arrays are intentionally excluded from Git."
+}

@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 import json
-import math
 import time
 import argparse
 from pathlib import Path
 
 import numpy as np
+from mechcube.representations import (
+    empr_components_vectorized,
+    hdmr_components_vectorized,
+)
 from physics_target_override import apply_target_override
 
 from run_shared_tucker_core_pareto import (
@@ -23,7 +26,6 @@ from run_shared_tucker_core_pareto import (
     fit_mode_covariances,
     fit_ridge,
     metrics,
-    normalized,
     paired_family_bootstrap,
     pca_features,
     read_manifest,
@@ -36,86 +38,6 @@ PAIR_NAMES = ("g12", "g13", "g23")
 PAIR_SHAPES = {"g12": (11, 10), "g13": (11, 6), "g23": (10, 6)}
 
 
-def hdmr_components(tensor: np.ndarray) -> dict[str, np.ndarray]:
-    g0 = tensor.mean(axis=(1, 2, 3), dtype=np.float64)
-    g1 = tensor.mean(axis=(2, 3), dtype=np.float64) - g0[:, None]
-    g2 = tensor.mean(axis=(1, 3), dtype=np.float64) - g0[:, None]
-    g3 = tensor.mean(axis=(1, 2), dtype=np.float64) - g0[:, None]
-    g12 = (
-        tensor.mean(axis=3, dtype=np.float64)
-        - g0[:, None, None]
-        - g1[:, :, None]
-        - g2[:, None, :]
-    )
-    g13 = (
-        tensor.mean(axis=2, dtype=np.float64)
-        - g0[:, None, None]
-        - g1[:, :, None]
-        - g3[:, None, :]
-    )
-    g23 = (
-        tensor.mean(axis=1, dtype=np.float64)
-        - g0[:, None, None]
-        - g2[:, :, None]
-        - g3[:, None, :]
-    )
-    return {
-        "main": np.concatenate((g0[:, None], g1, g2, g3), axis=1),
-        "g12": g12.reshape(len(tensor), -1),
-        "g13": g13.reshape(len(tensor), -1),
-        "g23": g23.reshape(len(tensor), -1),
-    }
-
-
-def empr_components(tensor: np.ndarray) -> dict[str, np.ndarray]:
-    n1, n2, n3 = tensor.shape[1:]
-    s1 = tensor.mean(axis=(2, 3), dtype=np.float64)
-    s2 = tensor.mean(axis=(1, 3), dtype=np.float64)
-    s3 = tensor.mean(axis=(1, 2), dtype=np.float64)
-    g0 = np.einsum(
-        "nijk,ni,nj,nk->n", tensor, s1, s2, s3, optimize=True
-    ) / (n1 * n2 * n3)
-    g1 = (
-        np.einsum("nijk,nj,nk->ni", tensor, s2, s3, optimize=True)
-        / (n2 * n3)
-        - g0[:, None] * s1
-    )
-    g2 = (
-        np.einsum("nijk,ni,nk->nj", tensor, s1, s3, optimize=True)
-        / (n1 * n3)
-        - g0[:, None] * s2
-    )
-    g3 = (
-        np.einsum("nijk,ni,nj->nk", tensor, s1, s2, optimize=True)
-        / (n1 * n2)
-        - g0[:, None] * s3
-    )
-    g12 = (
-        np.einsum("nijk,nk->nij", tensor, s3, optimize=True) / n3
-        - g0[:, None, None] * s1[:, :, None] * s2[:, None, :]
-        - g1[:, :, None] * s2[:, None, :]
-        - g2[:, None, :] * s1[:, :, None]
-    )
-    g13 = (
-        np.einsum("nijk,nj->nik", tensor, s2, optimize=True) / n2
-        - g0[:, None, None] * s1[:, :, None] * s3[:, None, :]
-        - g1[:, :, None] * s3[:, None, :]
-        - g3[:, None, :] * s1[:, :, None]
-    )
-    g23 = (
-        np.einsum("nijk,ni->njk", tensor, s1, optimize=True) / n1
-        - g0[:, None, None] * s2[:, :, None] * s3[:, None, :]
-        - g2[:, :, None] * s3[:, None, :]
-        - g3[:, None, :] * s2[:, :, None]
-    )
-    return {
-        "main": np.concatenate((g0[:, None], g1, g2, g3), axis=1),
-        "g12": g12.reshape(len(tensor), -1),
-        "g13": g13.reshape(len(tensor), -1),
-        "g23": g23.reshape(len(tensor), -1),
-    }
-
-
 def component_batch(
     source: CanonicalRaw,
     indices: np.ndarray,
@@ -123,9 +45,9 @@ def component_batch(
 ) -> dict[str, np.ndarray]:
     tensor = source.get(indices)
     if method == "HDMR":
-        return hdmr_components(tensor)
+        return hdmr_components_vectorized(tensor)
     if method == "EMPR":
-        return empr_components(tensor)
+        return empr_components_vectorized(tensor)
     raise ValueError(method)
 
 

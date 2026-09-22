@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Made HDMRLib 1.0.0, TensorLy 0.9.0, and scikit-learn explicit dependencies.
+- Added direct HDMRLib reference backends and tests against the paper-scale vectorized HDMR/EMPR equations.
+- Removed duplicate HDMR/EMPR equations from the controlled runner; it now imports the named audited batch functions.
+- Routed the readable Tucker projection through TensorLy and PCA/Ridge through scikit-learn.
+- Added a compact synthetic example and a library/provenance map.
+
 ## 0.1.0 - Private review release
 
 - Preserved the controlled Raw, Tucker, HDMR, EMPR-DAS, PCA, and parameter-only comparison sources.
@@ -7,4 +15,3 @@
 - Added the 54-run representative Abaqus validation scripts and lightweight final summaries.
 - Added paper-to-code documentation, external-data checksums, publication figures, and manuscript-value regression tests.
 - Isolated historical CNN, fixed-rank CP, and legacy preprocessing code.
-
