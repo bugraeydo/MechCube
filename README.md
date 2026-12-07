@@ -1,6 +1,8 @@
-# MechCube
+<h1 align="center">
+  <img src="docs/assets/mechcube-logo.webp" alt="MechCube" width="320">
+</h1>
 
-**Structured tensor representations for finite-element crack-tip fields.**
+<p align="center"><strong>Structured tensor representations for finite-element crack-tip fields.</strong></p>
 
 MechCube is a research software and benchmark framework for compact
 representations of multichannel finite-element fields and data-driven Mode-I
