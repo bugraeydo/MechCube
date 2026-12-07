@@ -2,7 +2,7 @@
 
 ## Historical benchmark
 
-The canonical first-paper benchmark contains 122,339 aligned records across six strata: edge, hole, and internal cracks, each with and without supplementary holes. Metadata include geometry, hole state, angle, applied load, stored crack-length parameter, retained tip, four archived K_I contours, the contour-1 target, representation indices, and provenance fields.
+The canonical Mode-I benchmark contains 122,339 aligned records across six strata: edge, hole, and internal cracks, each with and without supplementary holes. Metadata include geometry, hole state, angle, applied load, stored crack-length parameter, retained tip, four archived K_I contours, the contour-1 target, representation indices, and provenance fields.
 
 Internal-crack records retain `LeftCircle` only. Their stored length parameter is half-length. The `11 x 10` tensor shape preserves a 110-location extraction sequence and does not establish physical adjacency.
 
@@ -10,7 +10,7 @@ Internal-crack records retain `LeftCircle` only. Their stored length parameter i
 
 Tracked: schema documentation, manifest validation report, family-level fold assignment, protocol configs, small result summaries/statistics, publication figures, and representative FE CSV/JSON summaries.
 
-Excluded: the 160 MB canonical manifest containing local lineage paths; approximately 2 GB of combined tensor arrays; split NPZs and sample-level assignment CSVs; per-sample prediction NPZs; Abaqus ODB/input/job files; model checkpoints; caches; and Paper B/polar datasets.
+Excluded: the 160 MB canonical manifest containing local lineage paths; approximately 2 GB of combined tensor arrays; split NPZs and sample-level assignment CSVs; per-sample prediction NPZs; Abaqus ODB/input/job files; model checkpoints; caches; and separate polar datasets.
 
 ## Expected external layout
 
