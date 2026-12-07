@@ -21,3 +21,5 @@ No replacement predictions were generated. The tracked numerical files are copie
 
 The external-data checksum catalog is `manifests/checksums/data_checksums.csv`. A future Zenodo or equivalent deposit can mirror the documented `external/` logical layout without restructuring this code repository, subject to licensing and institutional approval.
 
+
+For the JBSMSE submission, see [the proposed Zenodo dataset plan](docs/ZENODO_DATASET_PLAN.md). The existing inventory and original-file hashes are historical evidence; newly sanitized or repackaged artifacts require their own checksums.

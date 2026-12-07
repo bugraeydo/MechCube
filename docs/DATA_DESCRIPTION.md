@@ -31,3 +31,7 @@ Set `MECHCUBE_DATA_ROOT` to the folder containing the two raw arrays when using 
 
 The repository does not assert that the excluded data are publicly available or legally redistributable. A future archival deposit requires institutional review.
 
+
+## Prospective data deposit
+
+See [ZENODO_DATASET_PLAN.md](ZENODO_DATASET_PLAN.md) for the proposed archival layout, checksums, sanitization and rerun gates. No deposit has been created. The canonical row order and raw-index mapping must remain unchanged in any releasable manifest.

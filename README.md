@@ -1,9 +1,27 @@
 # MechCube
 
-Code and compact evidence for the first MechCube/EAAI manuscript, **“MechCube:
+Research code and reproducibility evidence for **“MechCube:
 Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields for Stress
-Intensity Factor Prediction.”** Paper B/Engineering Fracture Mechanics material is
-not part of this repository.
+Intensity Factor Prediction.”** The current documentation follows the manuscript
+prepared for submission to the Journal of the Brazilian Society of Mechanical
+Sciences and Engineering (JBSMSE). The work is not represented as accepted or
+published. This repository covers the Mode-I benchmark only.
+
+Authors: Bugra Eyidogan, Suha Tuna, and Mesut Kirca (Istanbul Technical University).
+
+## Benchmark and headline results
+
+The archived benchmark contains 122,339 aligned samples from six geometry–hole-state
+strata. Each field has 110 extraction-order locations and six stress–strain channels.
+With a common Ridge predictor, the five-fold grouped sample-weighted MAE is
+5.091 for Raw-660 and 5.075 for Tucker-240 (MPa sqrt(mm)). Tucker reduces the
+per-sample predictor dimension by 63.6%; the paired family-macro difference is
+−0.015 (95% CI [−0.077, 0.050]), not a formal equivalence result.
+The parameter-only control performs best for grouped interpolation; the
+representation ranking depends on the transfer and data-scarcity regime.
+
+See [submission readiness](docs/SUBMISSION_READINESS.md) and the
+[dataset archive plan](docs/ZENODO_DATASET_PLAN.md).
 
 The central pipeline is:
 
@@ -66,8 +84,9 @@ verified physical node grid.
 
 ## Reproduce stored paper evidence
 
-No training is required to rebuild the stored tables/figures and check the locked
-manuscript values:
+No training is required to render selected stored table values, calculate
+checksums of the existing result figures, and check the locked manuscript fixtures.
+These are evidence checks, not full numerical reproduction:
 
 ```bash
 python scripts/reproduce_tables.py
@@ -92,5 +111,7 @@ The paper-to-code map is [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
 Large arrays, per-sample predictions, checkpoints, and Abaqus ODBs are excluded
 from Git. Only `fe_validation/` requires a separately licensed Abaqus/Standard
-2024 installation. Citation metadata are in `CITATION.cff`; licensing and
-redistribution review remains pending as described in `LICENSE_PENDING.md`.
+2024 installation. Citation metadata are in `CITATION.cff`. The manuscript states that data and code
+are available from the corresponding author upon reasonable request. No Zenodo
+DOI or public dataset is claimed. Licensing and redistribution review remain
+pending; see `LICENSE_PENDING.md` and `PUBLIC_RELEASE_PLAN.md`.

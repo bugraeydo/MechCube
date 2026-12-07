@@ -20,10 +20,10 @@ def main() -> None:
     output = root / "results" / "summary" / "reproduced_tables.md"
     values = json.loads(source.read_text(encoding="utf-8"))
     sections = [
-        markdown_table("Table 2: grouped benchmark", values["table_2_grouped"]),
-        markdown_table("Table 5: OOD", values["table_5_ood_mae"]),
-        markdown_table("Table 6: tail metrics", values["table_6_tail"]),
-        markdown_table("Table 7: representation cost", values["table_7_cost"]),
+        markdown_table("Table 5: grouped benchmark", values["table_2_grouped"]),
+        markdown_table("Table 7: OOD", values["table_5_ood_mae"]),
+        markdown_table("Table 8: tail metrics", values["table_6_tail"]),
+        markdown_table("Table 9: representation cost", values["table_7_cost"]),
     ]
     output.write_text("\n\n".join(sections) + "\n", encoding="utf-8")
     print(output)

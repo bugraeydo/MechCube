@@ -1,4 +1,4 @@
-## Table 2: grouped benchmark
+## Table 5: grouped benchmark
 
 | Method | family_macro_mae | r2 | rmse | sample_weighted_mae |
 |---|---:|---:|---:|---:|
@@ -9,7 +9,7 @@
 | EMPR-240 | 5.686 | 0.98044 | 8.713 | 5.818 |
 | PCA-240 | 7.633 | 0.96538 | 11.592 | 7.9 |
 
-## Table 5: OOD
+## Table 7: OOD
 
 | Method | held_out_angle | six_fold_mean |
 |---|---:|---:|
@@ -20,7 +20,7 @@
 | PCA-240 | 14.175 | 8.33 |
 | Parameter-only | 5.301 | 7.537 |
 
-## Table 6: tail metrics
+## Table 8: tail metrics
 
 | Method | bias | maximum | p95 | p99 |
 |---|---:|---:|---:|---:|
@@ -28,7 +28,7 @@
 | Tucker-240 | -0.186 | 141.952 | 16.291 | 26.635 |
 | HDMR-240 | -0.193 | 147.505 | 16.529 | 26.892 |
 
-## Table 7: representation cost
+## Table 9: representation cost
 
 | Method | bytes | inputs | seconds | shared_values |
 |---|---:|---:|---:|---:|

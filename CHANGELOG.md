@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Aligned submission-facing documentation and rendered table headings with the JBSMSE manuscript; preserved legacy fixture keys and numerical values.
+- Added an explicit submission-readiness checklist and a proposed Zenodo dataset packaging/verification plan.
+- Clarified private-review status and the distinction between stored evidence checks and full reruns.
+
 - Made HDMRLib 1.0.0, TensorLy 0.9.0, and scikit-learn explicit dependencies.
 - Added direct HDMRLib reference backends and tests against the paper-scale vectorized HDMR/EMPR equations.
 - Removed duplicate HDMR/EMPR equations from the controlled runner; it now imports the named audited batch functions.

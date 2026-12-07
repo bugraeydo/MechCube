@@ -1,12 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated MechCube manuscript."
+message: "If you use this software, please cite this software and the associated manuscript when its bibliographic record is available."
 title: "MechCube: Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields for Stress Intensity Factor Prediction"
 type: software
 version: 0.1.0
-date-released: 2026-09-21
+repository-code: "https://github.com/bugraeydo/MechCube"
 authors:
   - family-names: Eyidogan
     given-names: Bugra
+    orcid: "https://orcid.org/0009-0005-2556-2776"
   - family-names: Tuna
     given-names: Suha
   - family-names: Kirca

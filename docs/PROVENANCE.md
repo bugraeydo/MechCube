@@ -7,3 +7,7 @@ Scientific algorithms in `scripts/controlled/` are audited source migrations. Th
 Excluded evidence includes `top_tier_revision/manuscript_new/**`, Paper B figures/supplements/packages, polar and mixed-mode benchmarks, reviewer-closure projects, sparse-field/completion/DIC studies, and unrelated CAD work.
 
 Historical CNN, CP, and preprocessing scripts are retained only under `legacy/`; they do not support the controlled V4 ranking. The controlled EMPR-DAS definition uses the HDMRLib source corresponding to distribution 1.0.0 with DAS supports; its paper-scale vectorization is in `scripts/controlled/run_four_method_compact_ridge.py` and its direct/library-backed interface is in `src/mechcube/representations/empr.py`. The checkout's stale internal `__version__ = "0.1.2"` is recorded, not silently treated as the older PyPI 0.1.2 implementation.
+
+## JBSMSE submission alignment
+
+The current documentation follows the JBSMSE submission manuscript. V4 remains the historical provenance identifier, not a claim about the current journal or publication status. Numerical evidence and experiment source snapshots are preserved. See `REPRODUCIBILITY.md` for the current numbering.
