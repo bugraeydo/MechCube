@@ -78,7 +78,7 @@ The following are new migration/reproducibility code. Their scientific formulas 
 
 ## Explicitly excluded source families
 
-- `top_tier_revision/manuscript_new/**` and all EFM/Paper B manuscript/figure/supplement packages.
+- `top_tier_revision/manuscript_new/**` and all separate polar/mixed-mode manuscript, figure and supplement packages.
 - Polar, mixed-mode, factorial-polar, mesh-transfer, DIC, sparse-field, and completion scripts/results.
 - `final_reviewer_closure_v1/**`, `reviewer_proof_robustness_v1/**`, and unrelated `agentic-cad-siad-demo/**`.
 - Exploratory neural architectures and superseded physics-clean branches not used in the V4 reported tables.

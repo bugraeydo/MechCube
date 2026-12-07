@@ -4,9 +4,9 @@ Audit date: 2026-09-21
 
 ## Scope and scientific isolation
 
-- [x] Repository content is limited to the first MechCube/EAAI V4 manuscript
+- [x] Repository content is limited to the MechCube Mode-I V4 research
   evidence and its controlled validation materials.
-- [x] No Paper B/EFM manuscript, supplement, figure, prediction, or data artifact
+- [x] No separate polar or mixed-mode research artifact
   was copied.
 - [x] No unrelated unpublished project was copied.
 - [x] Raw, Tucker, HDMR, EMPR-DAS, PCA, parameter-only, grouped/OOD, low-data,

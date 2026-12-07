@@ -22,7 +22,7 @@ treated as repository content.
   directory.
 - Author names in `CITATION.cff` are intentional scholarly metadata, not
   account credentials.
-- Mentions of Paper B, EFM, polar, and mixed-mode work occur only in explicit
+- Mentions of separate polar and mixed-mode work occur only in explicit
   exclusion/provenance statements or in the preserved V4 tensorization
   limitation. No corresponding data, predictions, manuscript files, figures,
   or result packages are present.

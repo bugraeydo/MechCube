@@ -25,6 +25,6 @@ gh repo view bugraeydo/MechCube --json nameWithOwner,visibility,defaultBranchRef
 gh run list --repo bugraeydo/MechCube
 ```
 
-The first command must continue to report `PRIVATE` before reviewer access is granted.
+The first command must continue to report `PRIVATE` before authorized access is granted.
 GitHub Pages, Releases, and Zenodo integration must remain disabled during peer
 review.

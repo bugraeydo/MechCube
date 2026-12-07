@@ -1,7 +1,7 @@
 # Public-release plan
 
-This is a gated plan, not permission to publish. Initial submission, private peer review,
-or a later revision can be the release point if the authors approve.
+This is a gated research software and data release plan, not permission to publish.
+Release timing is determined by artifact readiness and author approval.
 
 - [ ] Confirm ownership, coauthor/institutional approval and third-party redistribution rights.
 - [ ] Choose and approve software and data licenses (MIT and CC BY 4.0 are candidates only).
@@ -12,7 +12,7 @@ or a later revision can be the release point if the authors approve.
 - [ ] Replace LICENSE_PENDING.md with approved licenses; review public-facing provenance docs.
 - [ ] Freeze a reviewed commit and create a versioned software release only after approvals.
 - [ ] Create and verify Zenodo dataset and software records and version-specific DOIs.
-- [ ] Update CITATION.cff, README and the manuscript availability statement with real identifiers.
+- [ ] Update CITATION.cff, README and associated research availability statements with real identifiers.
 - [ ] Make the repository public only with explicit approval; verify anonymous access to artifacts.
 
 Current state: private; no license grant, public release, DOI or external-data upload.

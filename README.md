@@ -1,11 +1,12 @@
 # MechCube
 
-Research code and reproducibility evidence for **“MechCube:
-Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields for Stress
-Intensity Factor Prediction.”** The current documentation follows the manuscript
-prepared for submission to the Journal of the Brazilian Society of Mechanical
-Sciences and Engineering (JBSMSE). The work is not represented as accepted or
-published. This repository covers the Mode-I benchmark only.
+**Structured tensor representations for finite-element crack-tip fields.**
+
+MechCube is a research software and benchmark framework for compact
+representations of multichannel finite-element fields and data-driven Mode-I
+stress intensity factor prediction. It combines controlled representation
+comparisons, grouped evaluation protocols, and representative finite-element
+verification to study compactness, data scarcity, and generalization.
 
 Authors: Bugra Eyidogan, Suha Tuna, and Mesut Kirca (Istanbul Technical University).
 
@@ -20,7 +21,7 @@ per-sample predictor dimension by 63.6%; the paired family-macro difference is
 The parameter-only control performs best for grouped interpolation; the
 representation ranking depends on the transfer and data-scarcity regime.
 
-See [submission readiness](docs/SUBMISSION_READINESS.md) and the
+See the [reproducibility guide](docs/REPRODUCIBILITY.md) and the
 [dataset archive plan](docs/ZENODO_DATASET_PLAN.md).
 
 The central pipeline is:
@@ -111,7 +112,7 @@ The paper-to-code map is [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
 Large arrays, per-sample predictions, checkpoints, and Abaqus ODBs are excluded
 from Git. Only `fe_validation/` requires a separately licensed Abaqus/Standard
-2024 installation. Citation metadata are in `CITATION.cff`. The manuscript states that data and code
-are available from the corresponding author upon reasonable request. No Zenodo
+2024 installation. Citation metadata are in `CITATION.cff`. Benchmark data and research code may be requested from the corresponding
+author, subject to applicable redistribution rights. No Zenodo
 DOI or public dataset is claimed. Licensing and redistribution review remain
 pending; see `LICENSE_PENDING.md` and `PUBLIC_RELEASE_PLAN.md`.

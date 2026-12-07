@@ -1,6 +1,6 @@
 # Data inventory and inclusion decision
 
-The source audit covered the complete first-paper working tree plus the frozen V4 and final representative FE-validation directories. The working tree also contains Paper B/polar studies and unrelated projects; those are outside this repository.
+The source audit covered the complete first-paper working tree plus the frozen V4 and final representative FE-validation directories. The working tree also contains separate polar studies and unrelated projects; those are outside this repository.
 
 | Data class | Observed form/scale | Purpose | Redistribution status | Required for paper audit? | Repository decision |
 |---|---|---|---|---|---|
@@ -15,11 +15,11 @@ The source audit covered the complete first-paper working tree plus the frozen V
 | Representative FE summaries | CSV/JSON, under 100 KB each | Mesh/contour audit | Derived, private-review use | Yes | Track |
 | Abaqus solver outputs | ODB/INP/DAT/MSG/STA/COM/PRT; campaign archive hundreds of MB | Full FE rerun provenance | Abaqus/provenance and redistribution review required | No for summary audit; yes for deep forensic rerun | Exclude; regenerate under `fe_validation/work/` where permitted |
 | Model checkpoints/caches | PT/PTH/CKPT/joblib and temporary arrays | Historical training state | Not assessed | No | Exclude |
-| Paper B/polar/mixed-mode data | NPY/NPZ/ODB/results under separate research branches | Engineering Fracture Mechanics / Paper B | Out of scope | No | Exclude categorically |
+| Separate polar/mixed-mode data | NPY/NPZ/ODB/results under separate research branches | Separate research scope | Out of scope | No | Exclude categorically |
 
 No replacement predictions were generated. The tracked numerical files are copies of small authoritative summaries or explicit regression fixtures transcribed from V4.
 
 The external-data checksum catalog is `manifests/checksums/data_checksums.csv`. A future Zenodo or equivalent deposit can mirror the documented `external/` logical layout without restructuring this code repository, subject to licensing and institutional approval.
 
 
-For the JBSMSE submission, see [the proposed Zenodo dataset plan](docs/ZENODO_DATASET_PLAN.md). The existing inventory and original-file hashes are historical evidence; newly sanitized or repackaged artifacts require their own checksums.
+For archival preparation, see [the proposed Zenodo dataset plan](docs/ZENODO_DATASET_PLAN.md). The existing inventory and original-file hashes are historical evidence; newly sanitized or repackaged artifacts require their own checksums.

@@ -31,7 +31,7 @@ MechCube-dataset-v1/
   predictions/repeated_low_data_five_subset_seeds.npz
 ```
 
-Include other original split/prediction artifacts needed for the low-data, tensorization and geometry-transfer analyses after identifying them locally; the catalog is not proof that all artifacts are present. Include authorized labels only if needed beyond the canonical manifest. Historical decomposition arrays, ODBs, checkpoints and unrelated Paper B/polar data are not part of the minimum archive. Include additional FE inputs or summaries only after redistribution review.
+Include other original split/prediction artifacts needed for the low-data, tensorization and geometry-transfer analyses after identifying them locally; the catalog is not proof that all artifacts are present. Include authorized labels only if needed beyond the canonical manifest. Historical decomposition arrays, ODBs, checkpoints and unrelated polar/mixed-mode data are not part of the minimum archive. Include additional FE inputs or summaries only after redistribution review.
 
 For the current runner, place the sanitized manifest at repository-relative `manifests/canonical_manifest.csv`; set MECHCUBE_DATA_ROOT to the directory containing the two raw NPY files. Follow the individual runner arguments/configs for split files. The archive layout is proposed, not automatically consumed by every script.
 
