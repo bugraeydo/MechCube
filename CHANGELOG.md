@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the dataset v1.0 DOI and setup instructions for the simplified nine-file deposit; preserved historical runner filenames and original checksum provenance.
+
 - Aligned research documentation and rendered table headings with the current benchmark report; preserved legacy fixture keys and numerical values.
 - Added an explicit release-readiness checklist and a proposed Zenodo dataset packaging/verification plan.
 - Clarified private-review status and the distinction between stored evidence checks and full reruns.

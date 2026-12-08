@@ -42,4 +42,4 @@ The table renderer produces selected fixture columns, not every cell in the manu
 
 ## Data-dependent reruns
 
-Large inputs and per-sample predictions are withheld from Git. Restore files according to `docs/DATA_DESCRIPTION.md` and verify them against `manifests/checksums/data_checksums.csv`. Do not substitute newly generated predictions when auditing the published values.
+The dataset record is [Zenodo v1.0 (10.5281/zenodo.24973363)](https://doi.org/10.5281/zenodo.24973363). Restore the raw inputs, sanitized manifest and split archives using [DATA_DESCRIPTION.md](DATA_DESCRIPTION.md). Verify the deposit using its SHA256SUMS.txt; the historical catalogue is not a checksum list for the sanitized manifest. Stored predictions are separate from the dataset. Do not substitute newly generated predictions when auditing frozen values. Full refits can vary numerically; stored-evidence checks do not establish exact reproduction.

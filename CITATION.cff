@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite this software and the associated manuscript when its bibliographic record is available."
+message: "If you use this software, please cite it and the dataset (https://doi.org/10.5281/zenodo.24973363) separately."
 title: "MechCube: Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields for Stress Intensity Factor Prediction"
 type: software
 version: 0.1.0

@@ -1,4 +1,6 @@
-# Proposed MechCube dataset archive (not deposited)
+# Historical dataset release plan
+
+This document preserves the original planning assumptions; it is not the final deposit inventory. The authors report publication of the simplified nine-file dataset v1.0 at [10.5281/zenodo.24973363](https://doi.org/10.5281/zenodo.24973363). For the current public filenames and runner setup, see [DATA_DESCRIPTION.md](DATA_DESCRIPTION.md). The proposal below has been superseded for the dataset contents.
 
 ## Record metadata draft
 

@@ -11,9 +11,9 @@ Release timing is determined by artifact readiness and author approval.
 - [ ] Review historical and derived artifacts individually before redistribution.
 - [ ] Replace LICENSE_PENDING.md with approved licenses; review public-facing provenance docs.
 - [ ] Freeze a reviewed commit and create a versioned software release only after approvals.
-- [ ] Create and verify Zenodo dataset and software records and version-specific DOIs.
+- [ ] Verify the dataset record and create a separate approved software record and version-specific DOI.
 - [ ] Update CITATION.cff, README and associated research availability statements with real identifiers.
 - [ ] Make the repository public only with explicit approval; verify anonymous access to artifacts.
 
-Current state: private; no license grant, public release, DOI or external-data upload.
+Current state: software repository private; software license and release pending. The authors report publication of dataset v1.0 at https://doi.org/10.5281/zenodo.24973363 (CC BY 4.0 shown in the record preview). Verify anonymous access separately. Dataset licensing does not determine software licensing.
 A prior audit is preserved as historical evidence, not a fresh security clearance.

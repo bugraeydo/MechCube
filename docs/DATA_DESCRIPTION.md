@@ -12,26 +12,56 @@ Tracked: schema documentation, manifest validation report, family-level fold ass
 
 Excluded: the 160 MB canonical manifest containing local lineage paths; approximately 2 GB of combined tensor arrays; split NPZs and sample-level assignment CSVs; per-sample prediction NPZs; Abaqus ODB/input/job files; model checkpoints; caches; and separate polar datasets.
 
-## Expected external layout
+## Dataset v1.0 and local setup
 
-By default, controlled scripts read:
+Dataset: [Zenodo record](https://zenodo.org/records/24973363), DOI
+[10.5281/zenodo.24973363](https://doi.org/10.5281/zenodo.24973363).
+The record is distinct from the software archive and the private historical inventory.
+
+Download the nine dataset files into a separate directory and follow the deposited
+README and DATA_DICTIONARY. Verify the downloadable files using the deposited
+SHA256SUMS.txt before making any local copies.
+
+| Public filename | Shape / purpose | Destination for current controlled runners |
+|---|---|---|
+| mechcube_raw_noholes.npy | 60,589 × 110 × 6 float64 | data_external/More_3cases_rawdata_combined.npy |
+| mechcube_raw_holes.npy | 61,750 × 110 × 6 float64 | data_external/All_Holes_3cases_rawdata_combined.npy |
+| mechcube_sif_labels.npy | 122,339 float64 targets | optional standalone labels; controlled readers use K1_target in manifest |
+| mechcube_manifest.csv | 122,339 canonical rows | manifests/canonical_manifest.csv |
+| mechcube_benchmark_splits.zip | 13 splits and six protocol files | extract and arrange as described below |
+| README.md, DATA_DICTIONARY.md, PROVENANCE.md, SHA256SUMS.txt | documentation and integrity | retain alongside the downloaded dataset |
+
+Copy the verified public arrays and manifest to the indicated paths in a local
+working checkout. Do not overwrite an existing different file. The original
+public names and bytes should remain unchanged in the download directory.
+`MECHCUBE_DATA_ROOT` can point to another directory containing the raw arrays
+under their historical filenames.
+
+Extract the split archive in a separate staging directory. Preserve filenames
+and use the deposited README to identify paths. Current angle and geometry
+wrappers expect these files:
 
 ```text
-data_external/
-  canonical_manifest.csv
-  More_3cases_rawdata_combined.npy
-  All_Holes_3cases_rawdata_combined.npy
-  splits/
-    confirmatory_grouped_cv/*.npz
-    geometry_logo/*.npz
-    ood_angle_extrapolation.npz
+data_external/splits/ood_angle_extrapolation.npz
+data_external/splits/geometry_logo/ood_geometry_<stratum>_seed42.npz
 ```
 
-Set `MECHCUBE_DATA_ROOT` to the folder containing the two raw arrays when using another location. The audited controlled scripts expect `manifests/canonical_manifest.csv`; use a local symlink/copy from `data_external/` or adapt that path explicitly in a private working branch.
+For low-data and tensorization scripts, copy the verified
+`grouped_load_family_seed42.npz` to repository-relative
+`splits/grouped_load_family_seed42.npz`. The grouped wrapper accepts a
+`--split` path to each of the five confirmatory NPZ files. Supply explicit
+`--output` paths under `results/generated/` when supported; run experiments
+that have fixed output paths in a disposable working checkout.
 
-The repository does not assert that the excluded data are publicly available or legally redistributable. A future archival deposit requires institutional review.
+Validate the manifest:
 
+```bash
+python scripts/validate_manifest.py manifests/canonical_manifest.csv
+```
 
-## Prospective data deposit
-
-See [ZENODO_DATASET_PLAN.md](ZENODO_DATASET_PLAN.md) for the proposed archival layout, checksums, sanitization and rerun gates. No deposit has been created. The canonical row order and raw-index mapping must remain unchanged in any releasable manifest.
+The historical checksum catalogue remains unchanged: its original private
+manifest hash is not the hash of the sanitized public manifest. Use the
+deposited checksums for the public files. Historical representation indices,
+precomputed decomposition arrays and stored prediction vectors are not part of
+the simplified dataset. They must not be substituted for fold-specific
+training-only representations. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md).

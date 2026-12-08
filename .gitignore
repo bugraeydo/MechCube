@@ -67,3 +67,6 @@ results/generated/
 *.tar
 *.gz
 
+
+# Local dataset manifest (not part of the software tree)
+/manifests/canonical_manifest.csv

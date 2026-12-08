@@ -7,5 +7,5 @@
 - Grouped cross-validation is confirmatory resampling on the same legacy benchmark, not independent external validation.
 - CP remains a fixed-rank historical attempt; no controlled rank sweep supports comparative conclusions.
 - Stored runtime values are implementation/machine-specific measurements.
-- Large data are absent from Git and cannot currently be claimed as publicly available or redistributable.
+- Large data are external to Git. The dataset record is DOI 10.5281/zenodo.24973363; historical artifacts and software have separate redistribution considerations.
 

@@ -4,6 +4,10 @@
 
 <p align="center"><strong>Structured tensor representations for finite-element crack-tip fields.</strong></p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.24973363"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24973363.svg" alt="Dataset DOI: 10.5281/zenodo.24973363"></a>
+</p>
+
 MechCube is a research software and benchmark framework for compact
 representations of multichannel finite-element fields and data-driven Mode-I
 stress intensity factor prediction. It combines controlled representation
@@ -24,7 +28,7 @@ The parameter-only control performs best for grouped interpolation; the
 representation ranking depends on the transfer and data-scarcity regime.
 
 See the [reproducibility guide](docs/REPRODUCIBILITY.md) and the
-[dataset archive plan](docs/ZENODO_DATASET_PLAN.md).
+[dataset setup guide](docs/DATA_DESCRIPTION.md).
 
 The central pipeline is:
 
@@ -61,7 +65,7 @@ The example creates synthetic `11 x 10 x 6` fields and runs direct HDMRLib,
 TensorLy, scikit-learn PCA, and scikit-learn Ridge calls. It is an API smoke test,
 not a manuscript result.
 
-## Representations in the paper
+## Benchmark representations
 
 - **Raw-660:** all 110 extraction-order locations and six channels.
 - **Tucker-120/240:** one shared HOSVD basis fitted only on training tensors.
@@ -97,16 +101,24 @@ python scripts/reproduce_figures.py
 pytest tests/test_result_regression.py
 ```
 
-A full ML rerun requires the excluded benchmark arrays, canonical manifest, and
-split archives listed in `manifests/checksums/data_checksums.csv`. Their expected
-layout is documented in [`docs/DATA_DESCRIPTION.md`](docs/DATA_DESCRIPTION.md).
+## Dataset access
+
+**MechCube Dataset v1.0:** [10.5281/zenodo.24973363](https://doi.org/10.5281/zenodo.24973363) · [Zenodo record](https://zenodo.org/records/24973363)
+
+The dataset record contains the two original raw field arrays, aligned Mode-I labels,
+a sanitized manifest, benchmark splits and protocols, documentation, and checksums.
+Controlled Tucker, HDMR, EMPR-DAS and PCA features are fitted from the raw fields
+using training-only data; historical precomputed representations are not included.
+Follow the [dataset setup guide](docs/DATA_DESCRIPTION.md) to map the public
+filenames to the current controlled runners. The dataset record is distinct from
+the software and its archived numerical evidence.
 The paper-to-code map is [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
 ## Scientific safeguards
 
 - Load families remain intact across splits.
 - Field/target load normalization precedes representation fitting.
-- Means, scales, decomposition bases, and Ridge hyperparameters are training-only.
+- Means, scales and decomposition bases are fitted on training data; Ridge penalties are selected on validation data.
 - Every representation uses the same Ridge prediction protocol.
 - The 54-run Abaqus campaign is representative validation, not full-corpus convergence proof.
 
@@ -114,7 +126,7 @@ The paper-to-code map is [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
 Large arrays, per-sample predictions, checkpoints, and Abaqus ODBs are excluded
 from Git. Only `fe_validation/` requires a separately licensed Abaqus/Standard
-2024 installation. Citation metadata are in `CITATION.cff`. Benchmark data and research code may be requested from the corresponding
-author, subject to applicable redistribution rights. No Zenodo
-DOI or public dataset is claimed. Licensing and redistribution review remain
-pending; see `LICENSE_PENDING.md` and `PUBLIC_RELEASE_PLAN.md`.
+2024 installation. Citation metadata are in `CITATION.cff`. The dataset record lists CC BY 4.0 for the data. This does not grant a software
+license. Software licensing and release review remain pending; see
+`LICENSE_PENDING.md` and `PUBLIC_RELEASE_PLAN.md`. Cite the dataset DOI separately
+from the software; no software DOI has been assigned here.
