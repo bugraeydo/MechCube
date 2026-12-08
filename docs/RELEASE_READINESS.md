@@ -13,7 +13,7 @@ MechCube: Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields f
 
 ## Availability
 
-The repository remains private pending final approval. Dataset v1.0 is published at [10.5281/zenodo.24973363](https://doi.org/10.5281/zenodo.24973363); the public Zenodo record and its nine-file listing were verified anonymously on 2026-12-08. The software is covered by the [MIT License](../LICENSE). No software DOI is assigned. Large benchmark artifacts are external to Git; see [DATA_DESCRIPTION.md](DATA_DESCRIPTION.md).
+The repository is public (verified via GitHub API on 2026-12-08). Version 1.0.0 is prepared; the release tag and software archive are pending. Dataset v1.0 is published at [10.5281/zenodo.24973363](https://doi.org/10.5281/zenodo.24973363); the public Zenodo record and its nine-file listing were verified anonymously on 2026-12-08. The software is covered by the [MIT License](../LICENSE). No software DOI is assigned. Large benchmark artifacts are external to Git; see [DATA_DESCRIPTION.md](DATA_DESCRIPTION.md).
 
 ## Release checklist
 

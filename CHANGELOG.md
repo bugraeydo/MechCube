@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 - First public version (release tag pending)
 
 - Added the MIT software license and clarified the project and dataset links in the README.
 

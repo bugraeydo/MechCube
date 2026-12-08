@@ -15,5 +15,5 @@ Release timing is determined by artifact readiness and author approval.
 - [ ] Update CITATION.cff, README and associated research availability statements with real identifiers.
 - [ ] Make the repository public only with explicit approval; verify anonymous access to artifacts.
 
-Current state: software repository private. Dataset v1.0 is available at https://doi.org/10.5281/zenodo.24973363. The public record and its nine-file listing were verified anonymously. No software DOI is assigned.
+Current state: software repository public (verified via GitHub API on 2026-12-08); version 1.0.0 prepared, release tag pending. Dataset v1.0 is available at https://doi.org/10.5281/zenodo.24973363. The public record and its nine-file listing were verified anonymously. No software DOI is assigned.
 A prior audit is preserved as historical evidence, not a fresh security clearance.

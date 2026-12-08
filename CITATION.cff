@@ -2,7 +2,15 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it and the dataset (https://doi.org/10.5281/zenodo.24973363) separately."
 title: "MechCube: Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields for Stress Intensity Factor Prediction"
 type: software
-version: 0.1.0
+version: 1.0.0
+license: MIT
+abstract: "Research software for compact representations of finite-element crack-tip fields and Mode-I stress intensity factor prediction, with grouped and out-of-distribution benchmark protocols."
+keywords:
+  - fracture mechanics
+  - finite element analysis
+  - tensor decomposition
+  - scientific machine learning
+  - stress intensity factor
 repository-code: "https://github.com/bugraeydo/MechCube"
 authors:
   - family-names: Eyidogan
