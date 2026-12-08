@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/mechcube-logo.webp" alt="MechCube logo" width="320">
+  <img src="docs/assets/mechcube-logo.svg" alt="MechCube logo" width="320">
 </p>
 
 <h1 align="center">MechCube</h1>
