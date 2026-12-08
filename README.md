@@ -1,12 +1,16 @@
-<h1 align="center">
-  <img src="docs/assets/mechcube-logo.webp" alt="MechCube" width="320">
-</h1>
+<p align="center">
+  <img src="docs/assets/mechcube-logo.webp" alt="MechCube logo" width="320">
+</p>
+
+<h1 align="center">MechCube</h1>
 
 <p align="center"><strong>Structured tensor representations for finite-element crack-tip fields.</strong></p>
 
 <p align="center">
   <a href="https://doi.org/10.5281/zenodo.24973363"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24973363.svg" alt="Dataset DOI: 10.5281/zenodo.24973363"></a>
 </p>
+
+<p align="center"><a href="https://doi.org/10.5281/zenodo.24973363">MechCube Dataset v1.0 on Zenodo</a></p>
 
 MechCube is a research software and benchmark framework for compact
 representations of multichannel finite-element fields and data-driven Mode-I
@@ -127,7 +131,6 @@ See also [numerical reproducibility notes](docs/NUMERICAL_REPRODUCIBILITY.md).
 
 Large arrays, per-sample predictions, checkpoints, and Abaqus ODBs are excluded
 from Git. Only `fe_validation/` requires a separately licensed Abaqus/Standard
-2024 installation. Citation metadata are in `CITATION.cff`. The dataset record lists CC BY 4.0 for the data. This does not grant a software
-license. Software licensing and release review remain pending; see
-`LICENSE_PENDING.md` and `PUBLIC_RELEASE_PLAN.md`. Cite the dataset DOI separately
-from the software; no software DOI has been assigned here.
+2024 installation. Citation metadata are in `CITATION.cff`. The software is
+licensed under the [MIT License](LICENSE), and the Zenodo dataset carries CC BY 4.0.
+Cite the dataset DOI separately from the software. No software DOI has been assigned.
