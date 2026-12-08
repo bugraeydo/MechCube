@@ -12,6 +12,12 @@
 
 <p align="center"><a href="https://doi.org/10.5281/zenodo.24973363">MechCube Dataset v1.0 on Zenodo</a></p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.24982080"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24982080.svg" alt="Software DOI: 10.5281/zenodo.24982080"></a>
+</p>
+
+<p align="center"><a href="https://doi.org/10.5281/zenodo.24982080">MechCube Software v1.0.0 on Zenodo</a></p>
+
 MechCube is a research software and benchmark framework for compact
 representations of multichannel finite-element fields and data-driven Mode-I
 stress intensity factor prediction. It combines controlled representation
@@ -133,4 +139,5 @@ Large arrays, per-sample predictions, checkpoints, and Abaqus ODBs are excluded
 from Git. Only `fe_validation/` requires a separately licensed Abaqus/Standard
 2024 installation. Citation metadata are in `CITATION.cff`. The software is
 licensed under the [MIT License](LICENSE), and the Zenodo dataset carries CC BY 4.0.
-Cite the dataset DOI separately from the software. No software DOI has been assigned.
+Cite the [MechCube v1.0.0 software](https://doi.org/10.5281/zenodo.24982080)
+and the [MechCube dataset](https://doi.org/10.5281/zenodo.24973363) separately.

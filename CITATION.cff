@@ -3,6 +3,8 @@ message: "If you use this software, please cite it and the dataset (https://doi.
 title: "MechCube: Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields for Stress Intensity Factor Prediction"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.24982080
+date-released: "2026-12-08"
 license: MIT
 abstract: "Research software for compact representations of finite-element crack-tip fields and Mode-I stress intensity factor prediction, with grouped and out-of-distribution benchmark protocols."
 keywords:
@@ -15,9 +17,12 @@ repository-code: "https://github.com/bugraeydo/MechCube"
 authors:
   - family-names: Eyidogan
     given-names: Bugra
+    affiliation: Istanbul Technical University
     orcid: "https://orcid.org/0009-0005-2556-2776"
   - family-names: Tuna
     given-names: Suha
+    affiliation: Istanbul Technical University
   - family-names: Kirca
     given-names: Mesut
+    affiliation: Istanbul Technical University
 
