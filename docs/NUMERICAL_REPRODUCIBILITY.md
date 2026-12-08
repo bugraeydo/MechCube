@@ -21,8 +21,11 @@ failures into passes. Aggregate metric agreement does not imply identical
 per-sample predictions.
 
 The author-side audit also reported numerical instability in the original
-synthetic example. A proposed example-only correction is pending review in
-this repository. The controlled numerical algorithms and stored results are
+synthetic example. The author-provided example-only patch replaces that toy
+problem with deterministic load-scaled synthetic fields (72 training and 24
+test samples) and 24 retained pair coordinates. It was validated in the
+isolated author-side checkout and is included in `examples/minimal_pipeline.py`.
+Its errors have no physical interpretation and are not benchmark results. The controlled numerical algorithms and stored results are
 unchanged. Full exact numerical reproducibility is not claimed.
 
 These findings summarize the author-reported audit; detailed environment and

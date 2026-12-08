@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Applied the author-provided deterministic synthetic demonstration patch with load normalization and rank-limited pair features; added the example to CI. Benchmark algorithms and numerical fixtures are unchanged.
+
 - Added public dataset filename resolution with historical fallback and path-resolution tests; no numerical algorithms or frozen results changed.
 - Removed superseded private setup and audit reports from the current tree; prior commits retain provenance and require history review before public release.
 

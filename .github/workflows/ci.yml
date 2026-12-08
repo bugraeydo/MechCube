@@ -21,7 +21,9 @@ jobs:
       - name: Import and lint
         run: |
           python -c "import mechcube; print(mechcube.__version__)"
-          ruff check src tests scripts/reproduce_tables.py scripts/reproduce_figures.py scripts/validate_manifest.py
+          ruff check src tests examples/minimal_pipeline.py scripts/reproduce_tables.py scripts/reproduce_figures.py scripts/validate_manifest.py
       - name: Test (non-Abaqus)
         run: pytest -m "not abaqus"
+      - name: Run synthetic example
+        run: python examples/minimal_pipeline.py
 

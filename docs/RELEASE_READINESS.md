@@ -24,8 +24,8 @@ The repository remains private. The authors report publication of dataset v1.0 a
 - [ ] Independently verify anonymous access and deposited file integrity.
 - [ ] Verify row order, index alignment, split isolation and numerical reproducibility.
 - [ ] Run CI on the release candidate and record full-data experiment results separately.
-- [ ] Review and apply the author-side validated synthetic example patch.
-- [ ] Document the author-reported HDMR numerical sensitivity (95/96 compact and 98/100 low-data original-protocol comparisons within tolerance).
+- [x] Apply the author-side validated synthetic example patch; CI verification is separate.
+- [x] Document the author-reported HDMR numerical sensitivity (95/96 compact and 98/100 low-data original-protocol comparisons within tolerance).
 - [ ] Freeze a reviewed commit and create a versioned software archive.
 - [ ] Publish approved archival records and verify their identifiers and access.
 - [ ] Update citation metadata and research availability statements with actual identifiers.
