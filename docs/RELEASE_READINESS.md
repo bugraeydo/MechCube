@@ -13,17 +13,20 @@ MechCube: Tensor-Decomposed Representations of Finite-Element Crack-Tip Fields f
 
 ## Availability
 
-The repository remains private. The authors report publication of dataset v1.0 at [10.5281/zenodo.24973363](https://doi.org/10.5281/zenodo.24973363). Independent anonymous access verification remains pending in this review. No software DOI is assigned. Large benchmark artifacts are external to Git; see [DATA_DESCRIPTION.md](DATA_DESCRIPTION.md).
+The repository remains private pending final approval. Dataset v1.0 is published at [10.5281/zenodo.24973363](https://doi.org/10.5281/zenodo.24973363); the public Zenodo record and its nine-file listing were verified anonymously on 2026-12-08. The software is covered by the [MIT License](../LICENSE). No software DOI is assigned. Large benchmark artifacts are external to Git; see [DATA_DESCRIPTION.md](DATA_DESCRIPTION.md).
 
 ## Release checklist
 
 - [ ] Obtain author and institutional approvals, where applicable.
-- [ ] Confirm software and data licenses and third-party redistribution rights.
+- [x] Add the MIT software license.
+- [ ] Confirm third-party redistribution rights before making the repository public.
 - [ ] Review the current tree and full Git history for sensitive or unrelated material.
 - [x] Stage the external dataset (author-reported verification).
-- [ ] Independently verify anonymous access and deposited file integrity.
+- [x] Verify anonymous access to the dataset record and file listing.
+- [ ] Independently verify checksums of files downloaded from the public record.
 - [ ] Verify row order, index alignment, split isolation and numerical reproducibility.
-- [ ] Run CI on the release candidate and record full-data experiment results separately.
+- [x] Run maintained CI commands locally against the current code: Ruff, 17 non-Abaqus tests, and the synthetic example.
+- [ ] Verify hosted CI for the final release commit.
 - [x] Apply the author-side validated synthetic example patch; CI verification is separate.
 - [x] Document the author-reported HDMR numerical sensitivity (95/96 compact and 98/100 low-data original-protocol comparisons within tolerance).
 - [ ] Freeze a reviewed commit and create a versioned software archive.
