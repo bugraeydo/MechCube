@@ -17,6 +17,7 @@ from physics_target_override import apply_target_override
 from run_shared_tucker_core_pareto import (
     CanonicalRaw,
     MANIFEST_PATH,
+    benchmark_split,
     ROOT,
     batches,
     choose_ranks,
@@ -295,7 +296,7 @@ def main() -> None:
     parser.add_argument(
         "--split",
         type=Path,
-        default=ROOT / "splits" / "grouped_load_family_seed42.npz",
+        default=benchmark_split("grouped_load_family_seed42.npz"),
     )
     parser.add_argument(
         "--output",

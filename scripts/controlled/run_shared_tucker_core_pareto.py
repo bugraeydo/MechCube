@@ -19,12 +19,19 @@ from pathlib import Path
 import numpy as np
 from sklearn.linear_model import Ridge
 
+from mechcube.utils.dataset_paths import resolve_manifest, resolve_raw, resolve_split
+
 
 ROOT = Path(__file__).resolve().parents[2]
-MANIFEST_PATH = ROOT / "manifests" / "canonical_manifest.csv"
 DATA_ROOT = Path(os.environ.get("MECHCUBE_DATA_ROOT", ROOT / "data_external"))
-NO_HOLES_RAW = DATA_ROOT / "More_3cases_rawdata_combined.npy"
-HOLES_RAW = DATA_ROOT / "All_Holes_3cases_rawdata_combined.npy"
+MANIFEST_PATH = resolve_manifest(ROOT, DATA_ROOT)
+NO_HOLES_RAW = resolve_raw(DATA_ROOT, holes=False)
+HOLES_RAW = resolve_raw(DATA_ROOT, holes=True)
+
+
+def benchmark_split(relative: str) -> Path:
+    return resolve_split(ROOT, DATA_ROOT, relative)
+
 BUDGETS = (32, 64, 128, 256)
 ALPHAS = (1e-4, 1e-3, 1e-2, 1e-1, 1.0, 10.0, 100.0, 1000.0)
 BATCH_SIZE = 2048

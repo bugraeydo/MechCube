@@ -4,7 +4,7 @@ This repository is currently private. Changes should be made on a branch and mus
 
 Before proposing a change:
 
-1. run `ruff check src scripts tests`;
+1. run the maintained CI lint scope: `ruff check src tests scripts/reproduce_tables.py scripts/reproduce_figures.py scripts/validate_manifest.py`;
 2. run `pytest`;
 3. run `python scripts/reproduce_tables.py`;
 4. confirm `tests/test_result_regression.py` still passes;

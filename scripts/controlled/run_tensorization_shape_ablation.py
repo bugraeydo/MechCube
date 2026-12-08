@@ -18,6 +18,7 @@ from run_shared_tucker_core_pareto import (
     BATCH_SIZE,
     CanonicalRaw,
     MANIFEST_PATH,
+    benchmark_split,
     ROOT,
     eigensystem,
     fit_ridge,
@@ -26,7 +27,7 @@ from run_shared_tucker_core_pareto import (
 )
 
 
-SPLIT_PATH = ROOT / "splits" / "grouped_load_family_seed42.npz"
+SPLIT_PATH = benchmark_split("grouped_load_family_seed42.npz")
 OUTPUT_PATH = ROOT / "results" / "tensorization_shape_ablation.json"
 PREDICTION_PATH = OUTPUT_PATH.with_suffix(".npz")
 CONFIGURATIONS = {

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added public dataset filename resolution with historical fallback and path-resolution tests; no numerical algorithms or frozen results changed.
+- Removed superseded private setup and audit reports from the current tree; prior commits retain provenance and require history review before public release.
+
 - Added the dataset v1.0 DOI and setup instructions for the simplified nine-file deposit; preserved historical runner filenames and original checksum provenance.
 
 - Aligned research documentation and rendered table headings with the current benchmark report; preserved legacy fixture keys and numerical values.

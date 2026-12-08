@@ -86,13 +86,13 @@ verified physical node grid.
 - `results/` — compact summaries and regression fixtures, not large predictions.
 - `figures/` — publication figures and generation provenance.
 - `fe_validation/` — separate Abaqus model/extraction/validation workflow.
-- `legacy/` — historical CNN and fixed-rank CP sources; excluded from primary claims.
+- `legacy/` — historical provenance only, not required for the current benchmark.
 - `docs/` — data, provenance, backend, protocol, and reproducibility details.
 
-## Reproduce stored paper evidence
+## Reproduce stored benchmark evidence
 
 No training is required to render selected stored table values, calculate
-checksums of the existing result figures, and check the locked manuscript fixtures.
+checksums of the existing result figures, and check the locked numerical fixtures.
 These are evidence checks, not full numerical reproduction:
 
 ```bash
@@ -109,10 +109,11 @@ The dataset record contains the two original raw field arrays, aligned Mode-I la
 a sanitized manifest, benchmark splits and protocols, documentation, and checksums.
 Controlled Tucker, HDMR, EMPR-DAS and PCA features are fitted from the raw fields
 using training-only data; historical precomputed representations are not included.
-Follow the [dataset setup guide](docs/DATA_DESCRIPTION.md) to map the public
-filenames to the current controlled runners. The dataset record is distinct from
+Follow the [dataset setup guide](docs/DATA_DESCRIPTION.md). The main controlled
+runners support the public filenames directly and retain historical filename compatibility. The dataset record is distinct from
 the software and its archived numerical evidence.
-The paper-to-code map is [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
+The experiment-to-code map is [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
+See also [numerical reproducibility notes](docs/NUMERICAL_REPRODUCIBILITY.md).
 
 ## Scientific safeguards
 

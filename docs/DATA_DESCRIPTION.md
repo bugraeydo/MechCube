@@ -22,7 +22,7 @@ Download the nine dataset files into a separate directory and follow the deposit
 README and DATA_DICTIONARY. Verify the downloadable files using the deposited
 SHA256SUMS.txt before making any local copies.
 
-| Public filename | Shape / purpose | Destination for current controlled runners |
+| Public filename | Shape / purpose | Historical filename or role |
 |---|---|---|
 | mechcube_raw_noholes.npy | 60,589 × 110 × 6 float64 | data_external/More_3cases_rawdata_combined.npy |
 | mechcube_raw_holes.npy | 61,750 × 110 × 6 float64 | data_external/All_Holes_3cases_rawdata_combined.npy |
@@ -31,11 +31,10 @@ SHA256SUMS.txt before making any local copies.
 | mechcube_benchmark_splits.zip | 13 splits and six protocol files | extract and arrange as described below |
 | README.md, DATA_DICTIONARY.md, PROVENANCE.md, SHA256SUMS.txt | documentation and integrity | retain alongside the downloaded dataset |
 
-Copy the verified public arrays and manifest to the indicated paths in a local
-working checkout. Do not overwrite an existing different file. The original
-public names and bytes should remain unchanged in the download directory.
-`MECHCUBE_DATA_ROOT` can point to another directory containing the raw arrays
-under their historical filenames.
+Place the verified downloads in `data_external/`, keeping their public filenames,
+or set `MECHCUBE_DATA_ROOT` to their directory. The current controlled field readers
+recognize the public filenames directly; the historical paths in the table are
+fallbacks for existing local datasets. Avoid mixing different dataset versions.
 
 Extract the split archive in a separate staging directory. Preserve filenames
 and use the deposited README to identify paths. Current angle and geometry
@@ -46,9 +45,9 @@ data_external/splits/ood_angle_extrapolation.npz
 data_external/splits/geometry_logo/ood_geometry_<stratum>_seed42.npz
 ```
 
-For low-data and tensorization scripts, copy the verified
-`grouped_load_family_seed42.npz` to repository-relative
-`splits/grouped_load_family_seed42.npz`. The grouped wrapper accepts a
+For low-data and tensorization scripts, place the verified
+`grouped_load_family_seed42.npz` under `data_external/splits/low_data/` or
+`data_external/splits/`. The historical repository-relative `splits/` path also works. The grouped wrapper accepts a
 `--split` path to each of the five confirmatory NPZ files. Supply explicit
 `--output` paths under `results/generated/` when supported; run experiments
 that have fixed output paths in a disposable working checkout.
@@ -56,7 +55,7 @@ that have fixed output paths in a disposable working checkout.
 Validate the manifest:
 
 ```bash
-python scripts/validate_manifest.py manifests/canonical_manifest.csv
+python scripts/validate_manifest.py data_external/mechcube_manifest.csv
 ```
 
 The historical checksum catalogue remains unchanged: its original private

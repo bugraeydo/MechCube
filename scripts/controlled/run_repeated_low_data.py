@@ -18,6 +18,7 @@ from run_raw660_ridge import raw_features
 from run_shared_tucker_core_pareto import (
     CanonicalRaw,
     MANIFEST_PATH,
+    benchmark_split,
     ROOT,
     choose_ranks,
     eigensystem,
@@ -29,7 +30,7 @@ from run_shared_tucker_core_pareto import (
 )
 
 
-SPLIT_PATH = ROOT / "splits" / "grouped_load_family_seed42.npz"
+SPLIT_PATH = benchmark_split("grouped_load_family_seed42.npz")
 OUTPUT_PATH = ROOT / "results" / "repeated_low_data_five_subset_seeds.json"
 PREDICTION_PATH = OUTPUT_PATH.with_suffix(".npz")
 SUBSET_SEEDS = (42042, 11111, 22222, 33333, 44444)

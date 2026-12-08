@@ -21,6 +21,7 @@ from run_raw660_ridge import raw_features
 from run_shared_tucker_core_pareto import (
     CanonicalRaw,
     MANIFEST_PATH,
+    benchmark_split,
     ROOT,
     choose_ranks,
     eigensystem,
@@ -34,7 +35,7 @@ from run_shared_tucker_core_pareto import (
 )
 
 
-SPLIT_PATH = ROOT / "splits" / "grouped_load_family_seed42.npz"
+SPLIT_PATH = benchmark_split("grouped_load_family_seed42.npz")
 OUTPUT = ROOT / "results" / "representation_efficiency_benchmark.json"
 
 
