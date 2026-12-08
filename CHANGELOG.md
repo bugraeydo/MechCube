@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the MIT software license and clarified the project and dataset links in the README.
+
 - Applied the author-provided deterministic synthetic demonstration patch with load normalization and rank-limited pair features; added the example to CI. Benchmark algorithms and numerical fixtures are unchanged.
 
 - Added public dataset filename resolution with historical fallback and path-resolution tests; no numerical algorithms or frozen results changed.
